@@ -6,4 +6,4 @@ Using this page you can manually initiate router or modem recovery cycles. You s
 
 ![Router Recovery](https://github.com/boazf/IWG/blob/master/images/RouterRecoveryScreenshot.png)
 
-After few seconds when router power is set to no, the switch state is set to on too. When recovery is on going, all screen controls are disabled.
+After a few seconds when router power is turned on, the switch state is set to on too. When recovery is on going, all screen controls are disabled.
