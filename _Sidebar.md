@@ -5,3 +5,5 @@
 **[Settings Page](https://github.com/boazf/IWG/wiki/Settings-Page)<br/>**
 
 **[History Page](https://github.com/boazf/IWG/wiki/History-Page)**
+
+**https://github.com/boazf/IWG/wiki/Recovery-State-Machine**
