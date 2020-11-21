@@ -22,4 +22,4 @@ When clicking on the History tab, the following screen appears:
 
 This screen is used to setup the maximum number of history records to store. All the configuration is stored in EEPROM memory so it will persist over shutdowns. Also history records are stored in EEPROM memory.
 
-It is possible to switch between settings tabs without saving changes, however after making all modifications it is necessary to press the save button in order to make the changes take in effect. If the cancel button is presses all modifications will be lost and the control page will be shown. If selecting a menu item, all modifications will be lost and the corresponding page will be shown.
+It is possible to switch between settings tabs without saving changes. However after making all changes it is necessary to press the save button in order to make the changes take in effect. All changes in all tabs will be stored and take in effect. If the cancel button is presses all modifications will be lost and the control page will be shown. If selecting a menu item, all modifications will be lost and the corresponding page will be shown.
