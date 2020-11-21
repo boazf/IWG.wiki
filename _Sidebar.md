@@ -6,4 +6,4 @@
 
 **[History Page](https://github.com/boazf/IWG/wiki/History-Page)**
 
-**https://github.com/boazf/IWG/wiki/Recovery-State-Machine**
+**[https://github.com/boazf/IWG/wiki/Recovery-State-Machine](Recovery State Machine)**
