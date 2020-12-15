@@ -4,9 +4,9 @@ The web application implement a settings page. Using this page the user can cont
 
 Using this page the user can disable auto-recovery. This is useful when you intentionally disconnect internet, like when you make changes to your internet infrastructure and you don't want that the device will start recovery cycles while you are making the changes. While auto-recovery is disabled, the user will see a note in the control page that auto-recovery is disabled. The user can still initiate router or modem recoveries by pressing the corresponding switch, or check connectivity and start recovery cycles if there is no connectivity.
 
-The second configurable parameter is the LAN address to which the application sends ping messages to verify connectivity. This parameter can left blank and so the application will not test LAN connectivity.
+The second configurable parameter is the LAN address to which the application sends ping messages to verify connectivity. This parameter can be left blank and so the application will not test LAN connectivity.
 
-The third parameter is some internet address that the application sends ping messages to verify internet connectivity. The fourth parameter is a secondary internet address to test connectivity. The application is using this address when the first address failed to respond to ping message. Only if both addresses fails to respond to ping messages, recovery cycles begin. It is possible to leave either one of the internet addresses blank. Then connectivity will be checked only against one address. however one address at least should be non-blank.
+The third parameter is some internet address that the application sends ping messages to verify internet connectivity. The fourth parameter is a secondary internet address to test connectivity. The application is using this address when the first address failed to respond to ping message. Only if both addresses fails to respond to ping messages, recovery cycles begin. It is possible to leave either one of the internet addresses blank. Then connectivity will be checked only against one address. However one address at least should be non-blank.
 
 Any change in the parameters should be followed by clicking on the save button, else non of the changes will take in effect.
 
@@ -14,12 +14,14 @@ When clicking on the Advanced tab, the following screen appears:
 
 ![Advanced Settings](https://github.com/boazf/IWG/blob/master/images/AdvancedSettingsScreenshot.png)
 
-This screen is used for more advanced application settings. The first two parameters sets the router and modem disconnect time. This is the time period that the modem or router is disconnected from power. The third and fourth parameters sets the maximum time to wait for internet connectivity to resume after the power was turn off and on to the corresponding device (router or modem). Connection test period sets the time between connectivity checks. This is the time period between sending ping messages for validating connectivity. When limit recovery cycles is turned off, recovery cycles will continue infinitely until internet connectivity is resumed. When limit recovery cycles is set to on, the number of recovery cycles is set to a maximum number. If this number of recovery cycles exceeds, recovery is declared as failed recovery. The application will continuously check internet connectivity and if connectivity is resumed it will switch to connected state. While recovery is in failed state, the user can still initiate router or modem recovery cycles and also trigger connectivity checks from the control page.
+This screen is used for more advanced application settings. The first two parameters sets the router and modem disconnect time. This is the time period that the modem or router is disconnected from power. The third and fourth parameters sets the maximum time to wait for internet connectivity to resume after the power was turned off and on to the corresponding device (router or modem). Connection test period sets the time between connectivity checks. This is the time period between sending ping messages for validating connectivity. When limit recovery cycles is turned off, recovery cycles will continue infinitely until internet connectivity is resumed. When limit recovery cycles is set to on, the number of recovery cycles is set to a maximum number. If this number of recovery cycles exceeds, recovery is declared as failed recovery. The application will continuously check internet connectivity and if connectivity is resumed it will switch to connected state. While recovery is in failed state, the user can still initiate router or modem recovery cycles and also trigger connectivity checks from the control page.
 
 When clicking on the History tab, the following screen appears:
 
 ![History Setup](https://github.com/boazf/IWG/blob/master/images/HistorySettingsScreenshot.png)
 
-This screen is used to setup the maximum number of history records to store. All the configuration is stored in EEPROM memory so it will persist over shutdowns. Also history records are stored in EEPROM memory.
+This screen is used to setup the maximum number of history records to store.
+
+All configuration parameters are stored in EEPROM memory so it will persist over shutdowns. Also history records are stored in EEPROM memory.
 
 It is possible to switch between settings tabs without saving changes. However after making all changes it is necessary to press the save button in order to make the changes take in effect. All changes in all tabs will be stored and take in effect. If the cancel button is presses all modifications will be lost and the control page will be shown. If selecting a menu item, all modifications will be lost and the corresponding page will be shown.
