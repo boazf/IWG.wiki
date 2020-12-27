@@ -1,6 +1,6 @@
 [Wemos D1 R32](https://www.aliexpress.com/item/33050924289.html?spm=a2g0s.9042311.0.0.27424c4dRAAClX)<br/>
 [Micro SD Card Reader](https://www.amazon.com/gp/product/B07BJ2P6X6/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)<br/>
-[Micro SD Cardq](https://www.amazon.com/gp/product/B087JCL881/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)<br/>
+[Micro SD Card](https://www.amazon.com/gp/product/B087JCL881/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)<br/>
 [2 Channel relay Board](https://www.amazon.com/gp/product/B00VH8926C/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)<br/>
 [9VDC/600mA Power Supply](https://www.aliexpress.com/item/1005001506053728.html?spm=a2g0s.9042311.0.0.27424c4d1jQmLS)<br/>
 [PG11 Cable Gland](https://www.aliexpress.com/item/4000257613078.html?spm=a2g0s.9042311.0.0.27424c4dyg36Jy)<br/>
