@@ -10,3 +10,6 @@ Web pages:<br/>
 **[Recovery State Machine](https://github.com/boazf/IWG/wiki/Recovery-State-Machine)**
 
 **[Electrical Diagram](https://github.com/boazf/IWG/wiki/Electrical-Diagram)**
+
+**[Parts List](https://github.com/boazf/IWG/wiki/Parts-List)**
+
