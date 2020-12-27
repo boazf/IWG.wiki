@@ -8,3 +8,5 @@ Web pages:<br/>
 * **[History Page](https://github.com/boazf/IWG/wiki/History-Page)**
 
 **[Recovery State Machine](https://github.com/boazf/IWG/wiki/Recovery-State-Machine)**
+
+**[Electrical Diagram](https://github.com/boazf/IWG/wiki/Electrical-Diagram)**
