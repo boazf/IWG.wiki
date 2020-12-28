@@ -4,7 +4,7 @@
 [2 Channel relay Board](https://www.amazon.com/gp/product/B00VH8926C/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)<br/>
 [9VDC/600mA Power Supply](https://www.aliexpress.com/item/1005001506053728.html?spm=a2g0s.9042311.0.0.27424c4d1jQmLS)<br/>
 [PG11 Cable Gland](https://www.aliexpress.com/item/4000257613078.html?spm=a2g0s.9042311.0.0.27424c4dyg36Jy)<br/>
-[LED Power Indicator](https://www.aliexpress.com/item/32893315943.html?spm=a2g0s.9042311.0.0.27424c4d58KK08)<br/>
+[Green 220VAC LED Power Indicator](https://www.aliexpress.com/item/32893315943.html?spm=a2g0s.9042311.0.0.27424c4d58KK08)<br/>
 [158x90x60mm Black Plastic Box](https://www.aliexpress.com/item/4000221174995.html?spm=a2g0s.9042311.0.0.27424c4dZCXPTZ)<br/>
 [M3*6mm Black Round Head Nylon Phillips Screws](https://www.aliexpress.com/item/33028169759.html?spm=a2g0s.9042311.0.0.27424c4dZCXPTZ)<br/>
 [M3*10mm Hex Black or White Nylon Standoff Spacer Female Column Flat Head](https://www.aliexpress.com/item/32813124031.html?spm=a2g0s.9042311.0.0.27424c4dZCXPTZ)<br/>
