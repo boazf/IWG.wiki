@@ -1,6 +1,6 @@
 # Arduino Internet Recovery Box
 
-This project is intended to run on an Arduino MEGA2560 board with Ethernet Shield 2, or ESP32 board with SD card reader. The code was tested on MEGA2560 and Wemos D1 Mini32. The code is developed using platformio in visual studio code.
+This project is intended to run on an Arduino MEGA2560 board with Ethernet Shield 2, or ESP32 board with SD card reader. The code was tested on MEGA2560 and Wemos D1 R32. The code is developed using platformio in visual studio code. The ESP32 version is far more stable mainly because the MEGA2560 version is running with very few free memory and in some cases there is not enough memory.
 
 What it does is basically continuously ping a server on the internet and optionally a local address on the LAN. If ping fails, it switches the router power to off and then on after several seconds. Then it waits for internet connectivity to resume. If internet connectivity is not resumed after some time, it switches the modem power to off and then on after several seconds. Then it waits for internet connectivity to resume. If internet connectivity does not resume, it goes again through the recovery attempts cycles until internet connectivity resumes, or maximum recovery cycles exceeded.
 
