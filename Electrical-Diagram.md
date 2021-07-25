@@ -1,2 +1,2 @@
-Electric diagram and PCB design can be found here: [Main board](https://oshwlab.com/boazf/arduino-internet-recovery-box-v4)
+Electric diagram and PCB design can be found here: [Main board](https://oshwlab.com/boazf/arduino-internet-recovery-box-v4)<br/>
 The switchboard electric diagram and PCB cab be found here: [Switchboard](https://oshwlab.com/boazf/switch-board-v2)
