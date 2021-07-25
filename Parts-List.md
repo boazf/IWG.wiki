@@ -1,3 +1,4 @@
+**This page contains information about an older version that I currently do not support. An update will be available soon.**<br/>
 [Wemos D1 R32](https://www.aliexpress.com/item/33050924289.html?spm=a2g0s.9042311.0.0.27424c4dRAAClX)<br/>
 [Micro SD Card Reader](https://www.amazon.com/gp/product/B07BJ2P6X6/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)<br/>
 [Micro SD Card](https://www.amazon.com/gp/product/B087JCL881/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)<br/>
