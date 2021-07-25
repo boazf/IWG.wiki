@@ -1,1 +1,1 @@
-![Electrical Diagram](https://github.com/boazf/IWG/blob/master/images/Arduino%20Internet%20Recovery%20Box.svg)
+Electric diagram and PCB design can be found here: [OSHLab](https://oshwlab.com/boazf/arduino-internet-recovery-box-v4)
