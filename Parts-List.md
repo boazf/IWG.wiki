@@ -1,17 +1,24 @@
-**This page contains information about an older version that I currently do not support. An update will be available soon.**<br/>
-[Wemos D1 R32](https://www.aliexpress.com/item/33050924289.html?spm=a2g0s.9042311.0.0.27424c4dRAAClX)<br/>
-[Micro SD Card Reader](https://www.amazon.com/gp/product/B07BJ2P6X6/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)<br/>
-[Micro SD Card](https://www.amazon.com/gp/product/B087JCL881/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&psc=1)<br/>
-[2 Channel relay Board](https://www.amazon.com/gp/product/B00VH8926C/ref=ppx_yo_dt_b_asin_title_o06_s00?ie=UTF8&psc=1)<br/>
-[9VDC/600mA Power Supply](https://www.aliexpress.com/item/1005001506053728.html?spm=a2g0s.9042311.0.0.27424c4d1jQmLS)<br/>
-[PG11 Cable Gland](https://www.aliexpress.com/item/4000257613078.html?spm=a2g0s.9042311.0.0.27424c4dyg36Jy)<br/>
-[Green 220VAC LED Power Indicator](https://www.aliexpress.com/item/32893315943.html?spm=a2g0s.9042311.0.0.27424c4d58KK08)<br/>
-[90 Degree Right Angle 2.1x5.5mm Male Plug](https://www.aliexpress.com/item/32806599439.html?spm=a2g0s.9042311.0.0.12fa4c4dwPVNYP)<br/>
-[Micro USB 90 Degrees Up Extention](https://www.aliexpress.com/item/4001268137154.html?spm=a2g0s.9042311.0.0.27424c4d374IZW)<br/>
-[158x90x60mm Black Plastic Box](https://www.aliexpress.com/item/4000221174995.html?spm=a2g0s.9042311.0.0.27424c4dZCXPTZ)<br/>
-[M3*6mm Black Round Head Nylon Phillips Screws](https://www.aliexpress.com/item/33028169759.html?spm=a2g0s.9042311.0.0.27424c4dZCXPTZ)<br/>
-[M3*10mm Hex Black or White Nylon Standoff Spacer Female Column Flat Head](https://www.aliexpress.com/item/32813124031.html?spm=a2g0s.9042311.0.0.27424c4dZCXPTZ)<br/>
-[M3*6mm Black Countersunk Head Flat Phillips Nylon Screws](https://www.aliexpress.com/item/33038969000.html?spm=a2g0s.9042311.0.0.27424c4dZCXPTZ)<br/>
-[M2*6mm Stainless steel Flat Countersunk Head Phillips Screws](https://www.aliexpress.com/item/32807618679.html?spm=a2g0s.9042311.0.0.27424c4d374IZW)<br/>
-[M2*10mm Black Nylon Standoff Spacer Female Column Flat Head](https://www.aliexpress.com/item/32813124031.html?spm=a2g0s.9042311.0.0.27424c4dzRD6Z3)<br/>
-[M2*6mm Black Nylon Phillips Round Head Screws](https://www.aliexpress.com/item/33028169759.html?spm=a2g0s.9042311.0.0.27424c4dzRD6Z3)<br/>
+[Resistos](https://www.aliexpress.com/item/1005002369557854.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
+[3.3VDC/3W Power Supply](https://www.aliexpress.com/item/32921302345.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)
+[LED Indicator](https://www.aliexpress.com/item/1005002629483980.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)
+[5nF/400V Capacitors](https://www.aliexpress.com/item/1005002863669805.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)
+[USR-ES1 Ethernet Adaptor](https://www.aliexpress.com/item/32598945210.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)
+[MOC3020 Opto-Coupler](https://www.aliexpress.com/item/4001206161856.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)
+[Micro SD Mini Adaptor](https://www.aliexpress.com/item/32867572635.html?spm=a2g0s.9042311.0.0.27424c4dFRg7Gw)
+[10 Pins 1.27mm pitch JTAG Cable](https://www.aliexpress.com/item/32967146013.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)
+[10/6 Pins 1.27mm Pitch JTAG Male Socket](https://www.aliexpress.com/item/1005001311332780.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)
+[0.1uF/50V Capacitors](https://www.aliexpress.com/item/32865098104.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)
+[Microswitch 4.5x4.5x3.8mm Pushbutton](https://www.aliexpress.com/item/32909221119.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)
+[ESP-WROOM-32U Microprocessor](https://www.aliexpress.com/item/4001053879702.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)
+[Panel mount RJ45 Female Socket](https://www.aliexpress.com/item/32956665771.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd)
+[Plastic Project Box 115x90x55mm](https://www.aliexpress.com/item/4000774620905.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd)
+[1A 5x20mm Fuse](https://www.aliexpress.com/item/33002831916.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)
+[Dual 220VAC Socket](https://www.aliexpress.com/item/4000802019349.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)
+[Blue/Red/Yello Pushbutton with 3V LED 12x12x7.3mm](https://www.aliexpress.com/item/1005001600601415.html?spm=a2g0s.9042311.0.0.27424c4djenpeO)
+[220VAC Self-Locking Power Switch with White Light Indicator](https://www.aliexpress.com/item/4001246312476.html?spm=a2g0s.9042311.0.0.27424c4djenpeO)
+[HB9500 4 Pins Power Terminal](https://www.aliexpress.com/item/4000902287561.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)
+[32GB MicroSD Card](https://www.aliexpress.com/item/32690158317.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)
+[Fuse Holder 5x20mm](https://www.aliexpress.com/item/32996661831.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)
+[2 Pins Connector](https://www.aliexpress.com/item/4000612724031.html?spm=a2g0s.9042311.0.0.27424c4d1Vgvhg)
+[Triac BTA16](https://www.aliexpress.com/item/32895587434.html?spm=a2g0s.9042311.0.0.27424c4d1OUuiS)
+[Cable Gland PG-9](https://www.aliexpress.com/item/4000257613078.html?spm=a2g0s.9042311.0.0.27424c4dQ4ATOX)
