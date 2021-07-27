@@ -23,3 +23,4 @@
 [Triac BTA16](https://www.aliexpress.com/item/32895587434.html?spm=a2g0s.9042311.0.0.27424c4d1OUuiS)<br/>
 [Cable Gland PG-7](https://www.aliexpress.com/item/4000257613078.html?spm=a2g0s.9042311.0.0.27424c4dQ4ATOX)<br/>
 [3 Pins Connector](https://www.aliexpress.com/item/33018729203.html?spm=a2g0s.9042311.0.0.27424c4dKacK3v)<br/>
+[Power Cable 2 Cores 18AWG](https://www.aliexpress.com/item/33033335605.html?spm=a2g0s.9042311.0.0.27424c4dUDu9qK)<br/>
