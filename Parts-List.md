@@ -15,10 +15,11 @@
 [1A 5x20mm Fuse](https://www.aliexpress.com/item/33002831916.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)<br/>
 [Dual 220VAC Socket](https://www.aliexpress.com/item/4000802019349.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)<br/>
 [Blue/Red/Yello Pushbutton with 3V LED 12x12x7.3mm](https://www.aliexpress.com/item/1005001600601415.html?spm=a2g0s.9042311.0.0.27424c4djenpeO)<br/>
-[220VAC Self-Locking Power Switch with White Light Indicator](https://www.aliexpress.com/item/4001246312476.html?spm=a2g0s.9042311.0.0.27424c4djenpeO)<br/>
+[Self-Locking 220VAC Power Switch with White Light Indicator 12mm](https://www.aliexpress.com/item/4001246312476.html?spm=a2g0s.9042311.0.0.27424c4djenpeO)<br/>
 [HB9500 4 Pins Power Terminal](https://www.aliexpress.com/item/4000902287561.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)<br/>
 [32GB MicroSD Card](https://www.aliexpress.com/item/32690158317.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)<br/>
 [Fuse Holder 5x20mm](https://www.aliexpress.com/item/32996661831.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)<br/>
 [2 Pins Connector](https://www.aliexpress.com/item/4000612724031.html?spm=a2g0s.9042311.0.0.27424c4d1Vgvhg)<br/>
 [Triac BTA16](https://www.aliexpress.com/item/32895587434.html?spm=a2g0s.9042311.0.0.27424c4d1OUuiS)<br/>
-[Cable Gland PG-9](https://www.aliexpress.com/item/4000257613078.html?spm=a2g0s.9042311.0.0.27424c4dQ4ATOX)<br/>
+[Cable Gland PG-7](https://www.aliexpress.com/item/4000257613078.html?spm=a2g0s.9042311.0.0.27424c4dQ4ATOX)<br/>
+[3 Pins Connector](https://www.aliexpress.com/item/33018729203.html?spm=a2g0s.9042311.0.0.27424c4dKacK3v)<br/>
