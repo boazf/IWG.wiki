@@ -2,5 +2,5 @@ Front panel:<br/>
 ![Front Panel](https://github.com/boazf/IWG/blob/master/images/IMG_8439.JPG)
 <br/>Side panel with RJ45 plug and mains power switch:<br/>
 ![Side Panel](https://github.com/boazf/IWG/blob/master/images/IMG_8440.JPG)
-<br/>Back side with 200VAC sockets:<br/>
+<br/>Back side with 220VAC sockets. The 220VAC sockets are attached to the back side of the box using screws. The wires are going through a hole in the sockets assembly and the back side of the box. So no wires can be seen from the outside. The 8mm hole in the PCB is used in order to pass the wires through the PCB and connect them to the connector terminal (CN1).<br/>
 ![Back Side](https://github.com/boazf/IWG/blob/master/images/IMG_8441.JPG)
