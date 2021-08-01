@@ -5,8 +5,8 @@ The setup process is slightly different when the box is used with wired ethernet
 ### Wired ethernet:
 * The blue (left most) lamp blinks for 10 seconds. This delay is required for the router to get through its first initialization process. Without this delay period the router might assign a wrong address to the box. This time can be configured using the RouterInitTimeSec parameter in the config.txt file. The default value is 10 (seconds), in case this parameter is omitted from the file.
 * The red Modem lamp blinks until the box is assigned with an IP address by the router.
-* The yellow unlock lamp blinks until DNS queries returns successfully. This in general means that the router and modem established a valid connection to the Internet.
-* The red Router lamp blinks until a valid time reading is returned from the time server.
+* The yellow unlock lamp blinks until DNS queries returns successfully. This in general means that the router and modem established a valid connection to the Internet. This stage is limited by default to 5 minutes. This time period can be changed using the DNSAvailTimeSec configuration parameter in config.txt file. If DNS queries are not successful within this time limit, initialization would still continue to the next stage.
+* The red Router lamp blinks until a valid time reading is returned from the time server. This stage is limited to 5 minutes. If time could not be retrieved from the time server within this time limit, initialization stage is ended. This means that the time stamps for recovery records shown in the history page would not be correct. The code still periodically attempts to retrieve the time from the time server also during the operational stage.
 
 Each of the three last stages above can fail. If this happens, the box would still get into the operational state, but it would most probably start recovery cycles right away.
 ### Wifi:
