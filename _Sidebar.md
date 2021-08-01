@@ -7,6 +7,8 @@ Web pages:<br/>
 
 * **[History Page](https://github.com/boazf/IWG/wiki/History-Page)**
 
+**[Controlling the box manually](https://github.com/boazf/IWG/wiki/Manual-Control)**
+
 **[Recovery State Machine](https://github.com/boazf/IWG/wiki/Recovery-State-Machine)**
 
 **[Electrical Diagram and PCB](https://github.com/boazf/IWG/wiki/Electrical-Diagram)**
