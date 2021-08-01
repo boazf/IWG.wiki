@@ -1,4 +1,5 @@
 Front panel:<br/>
+The two green lamps indicate whether power is connected to the router and the modem accordingly. The other four lamps at the bottom are the lamps and buttons of the manual control.
 ![Front Panel](https://github.com/boazf/IWG/blob/master/images/IMG_8439.JPG)
 
 ***
