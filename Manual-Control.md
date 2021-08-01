@@ -1,14 +1,14 @@
-The manual control is used to control the recovery without the HTML interface and get information about the recovery stages. Aa secondary usage for the indicator lamps of the manual control is to get information about the setup (initialization) stages when the box is turned on.
+The manual control is used to control recovery from the box front panel instead of the HTML interface and get information about the recovery stages. A secondary usage for the lamps of the manual control is to get information about the setup (initialization) stages when the box is turned on until it is operational.
 
 ## Initialization Stages:
-The setup process in different when the box is used with wired ethernet or with WiFi.
+The setup process is slightly different when the box is used with wired ethernet or with WiFi.
 ### Wired ethernet:
-The blue (left most) lamp blinks for 10 seconds. This delay is required for the router to get through its first initialization process. Without this delay period the router may assign a wrong address to the box. This time can be configured using the RouterInitTimeSec parameter in the config.txt file. The default value is 10, if this parameter is omitted from the file.
+The blue (left most) lamp blinks for 10 seconds. This delay is required for the router to get through its first initialization process. Without this delay period the router might assign a wrong address to the box. This time can be configured using the RouterInitTimeSec parameter in the config.txt file. The default value is 10 (seconds), in case this parameter is omitted from the file.
 The red Modem lamp blinks until the box is assigned with an IP address by the router.
-The yellow unlock lamp blinks until DNS queries do not fail. This in general means that the router and modem established valid connection to the Internet.
+The yellow unlock lamp blinks until DNS queries do not fail. This in general means that the router and modem established a valid connection to the Internet.
 The red Router lamp blinks until a valid time reading is returned from the time server.
 ### Wifi:
-The blue lamp lights constantly almost right after turning the box on.
+The blue lamp lit constantly almost right after turning the box on.
 The rest of the lamps function the same as with wired ethernet.
 
 ## Controlling the box manually
