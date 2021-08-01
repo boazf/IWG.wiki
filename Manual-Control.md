@@ -1,6 +1,6 @@
 The manual control is used to control recovery from the box front panel instead of the HTML interface and get information about the recovery stages. A secondary usage for the lamps of the manual control is to get information about the setup (initialization) stages when the box is turned on until it is operational.
 
-When the Control page is shown in the browser and manual control is used, the control page is updated according to the operations done by the user. Also when the box in controlled from the Control page, the indicators lamps of the manual control are updated accordingly.
+When the Control page is shown in the browser and manual control is used, the control page is updated according to the operations done by the user. Also when the box is controlled from the Control page, the indicators lamps of the manual control are updated accordingly.
 
 ## Initialization Stages:
 The setup process is slightly different when the box is used with wired ethernet or with WiFi.
