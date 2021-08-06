@@ -19,7 +19,7 @@ The rest of the lamps function the same as with wired ethernet.
 ### Normal state
 In normal state, when Internet is connected, the lamps lit as follows: the blue lamp lit in full brightness, the other three lamps lit dimly.
 ### Initiating connection test
-When the box is in the normal state, that is Internet is connected (no recovery is in progress), pressing the blue button will start a connection test cycle. During this cycle the blue lamp will flash until connection is tested to be OK, otherwise a recovery cycle will start. Usually when internet is connected, the blue lamp will blink once briefly and will return to light in full brightness.
+When the box is in the normal state, that is Internet is connected (no recovery is in progress), pressing the blue button will start a connection test cycle. During this cycle the blue lamp will flash until connection is tested to be OK, otherwise a recovery cycle will start. Usually when internet is connected, the blue lamp will briefly blink once and will return to lit in full brightness.
 ### Initiating router or modem recovery cycle:
 When the box is in the normal state, pressing the yellow unlock button for one second unlocks the red modem and router recovery buttons for three seconds. During this time the yellow unlock button and the two red modem and router recovery buttons lit in full brightness. When the recovery buttons are unlocked, pressing the modem button initiates a modem recovery cycle and pressing the router button initiates a router recovery cycle.
 ### During a recovery cycle:
