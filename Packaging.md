@@ -14,6 +14,12 @@ Back side with 220VAC sockets. The 220VAC sockets are attached to the back side 
 
 ***
 The box opened:<br/>
-[Opened box](https://github.com/boazf/IWG/blob/master/images/IMG_8461.JPG)
+![Opened box](https://github.com/boazf/IWG/blob/master/images/IMG_8461.JPG)
 
 ***
+The printed circuit board:<br/>
+![Opened box](https://github.com/boazf/IWG/blob/master/images/IMG_8462.JPG)
+
+***
+The switch board and indicator lamps:<br/>
+![Opened box](https://github.com/boazf/IWG/blob/master/images/IMG_8463.JPG)
