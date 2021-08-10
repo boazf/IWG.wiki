@@ -3,9 +3,13 @@ The switchboard electric diagram and PCB cab be found here: [Switchboard](https:
 
 ***
 The unassembled PCBs:<br/>
-![https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg](Unassembled PCBs)<br/>
+![Unassembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg)<br/>
 
 ***
 Assembled main board:<br/>
-![https://github.com/boazf/IWG/blob/master/images/PCB1.jpg](PCB1)<br/>
-![https://github.com/boazf/IWG/blob/master/images/PCB2.jpg](PCB2)<br/>
+![PCB1](https://github.com/boazf/IWG/blob/master/images/PCB1.jpg)<br/>
+![PCB2](https://github.com/boazf/IWG/blob/master/images/PCB2.jpg)<br/>
+
+***
+Assembled switchboard:<br/>
+![Assembled switchboard](https://github.com/boazf/IWG/blob/master/images/IMG_8470.JPG)
