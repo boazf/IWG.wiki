@@ -11,7 +11,7 @@ Web pages:<br/>
 
 **[Recovery State Machine](https://github.com/boazf/IWG/wiki/Recovery-State-Machine)**
 
-**[Electrical Diagram and PCB](https://github.com/boazf/IWG/wiki/Electrical-Diagram)**
+**[Electrical Diagram and PCB](https://github.com/boazf/IWG/wiki/Electrical-Diagram-and-PCB)**
 
 **[Parts List](https://github.com/boazf/IWG/wiki/Parts-List)**
 
