@@ -1,2 +1,16 @@
 [Main board](https://oshwlab.com/boazf/arduino-internet-recovery-box-v4)<br/>
-[Switchboard](https://oshwlab.com/boazf/switch-board-v2)
+[Switchboard](https://oshwlab.com/boazf/switch-board-v2)<br/>
+***
+Unassembled PCBs:<br/>
+![Unassembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg)<br/>
+
+***
+Assembled PCBs:<br/>
+![Assembled PCB1](https://github.com/boazf/IWG/blob/master/images/PCB1.jpg)<br/>
+![Assembled PCB2](https://github.com/boazf/IWG/blob/master/images/PCB2.jpg)<br/>
+
+***
+Assembled switchboard:<br/>
+![Assembled switchboard](https://github.com/boazf/IWG/blob/master/images/IMG_8470.JPG)<br/>
+
+***
