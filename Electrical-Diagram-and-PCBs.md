@@ -7,8 +7,8 @@ The unassembled PCBs:<br/>
 
 ***
 Assembled main board:<br/>
-![PCB1](https://github.com/boazf/IWG/blob/master/images/PCB1.jpg)<br/>
-![PCB2](https://github.com/boazf/IWG/blob/master/images/PCB2.jpg)<br/>
+![Main PCB1](https://github.com/boazf/IWG/blob/master/images/PCB1.jpg)<br/>
+![Main PCB2](https://github.com/boazf/IWG/blob/master/images/PCB2.jpg)<br/>
 
 ***
 Assembled switchboard:<br/>
