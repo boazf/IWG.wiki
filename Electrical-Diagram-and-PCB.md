@@ -5,7 +5,7 @@ Unassembled PCBs:<br/>
 ![Unassembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg)<br/>
 
 ***
-Assembled PCBs:<br/>
+Assembled main PCB:<br/>
 ![Assembled PCB1](https://github.com/boazf/IWG/blob/master/images/PCB1.jpg)<br/>
 ![Assembled PCB2](https://github.com/boazf/IWG/blob/master/images/PCB2.jpg)<br/>
 
