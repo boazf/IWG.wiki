@@ -2,7 +2,7 @@
 [Switchboard electrical diagram and PCB design](https://oshwlab.com/boazf/switch-board-v2)<br/>
 ***
 Unassembled PCBs:<br/>
-![Unassembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg)<br/>
+![Non-assembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg)<br/>
 
 ***
 Assembled main PCB:<br/>
