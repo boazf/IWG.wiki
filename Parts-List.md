@@ -1,7 +1,7 @@
 **The links in this list can be viewed only from a browser not running on a smartphone. For some reason links to AliExpress product pages do not work from a smartphone.**<br/>
 [39Ω/150Ω/330Ω/10KΩ Resistos](https://www.aliexpress.com/item/1005002369557854.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [3.3VDC/3W Power Supply](https://www.aliexpress.com/item/32921302345.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
-[LED Indicator](https://www.aliexpress.com/item/1005002629483980.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
+[Panel Mount 3.3V LED Indicator](https://www.aliexpress.com/item/1005002629483980.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [5nF/400V Capacitors](https://www.aliexpress.com/item/1005002863669805.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [USR-ES1 Ethernet Adaptor](https://www.aliexpress.com/item/32598945210.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [MOC3063 Opto-Coupler](https://www.aliexpress.com/item/4001206161856.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
