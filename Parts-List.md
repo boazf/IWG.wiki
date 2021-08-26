@@ -3,7 +3,7 @@
 [3.3VDC/3W Power Supply](https://www.aliexpress.com/item/32921302345.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [Panel Mount 3.3V LED Indicator](https://www.aliexpress.com/item/1005002629483980.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [5nF/400V Capacitors](https://www.aliexpress.com/item/1005002863669805.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
-[USR-ES1 Ethernet Adaptor](https://www.aliexpress.com/item/32598945210.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU) Optional<br/>
+[USR-ES1 Ethernet Adaptor](https://www.aliexpress.com/item/32598945210.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU) (Optional)<br/>
 [MOC3063 Opto-Coupler](https://www.aliexpress.com/item/4001206161856.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [Micro SD Mini Adaptor](https://www.aliexpress.com/item/32867572635.html?spm=a2g0s.9042311.0.0.27424c4dFRg7Gw)<br/>
 [10 Pins 1.27mm pitch JTAG Cable](https://www.aliexpress.com/item/32967146013.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
@@ -11,7 +11,7 @@
 [0.1uF/50V Capacitors](https://www.aliexpress.com/item/32865098104.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [Microswitch 4.5x4.5x3.8mm Pushbutton](https://www.aliexpress.com/item/32909221119.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [ESP-WROOM-32U Microprocessor](https://www.aliexpress.com/item/4001053879702.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
-[Panel mount RJ45 Female Socket](https://www.aliexpress.com/item/32956665771.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd) Optional<br/>
+[Panel mount RJ45 Female Socket](https://www.aliexpress.com/item/32956665771.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd) (Optional)<br/>
 [Plastic Project Box 115x90x55mm](https://www.aliexpress.com/item/4000774620905.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd)<br/>
 [1A 5x20mm Fuse](https://www.aliexpress.com/item/33002831916.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)<br/>
 [Dual 220VAC Socket](https://www.aliexpress.com/item/4000802019349.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)<br/>
