@@ -21,10 +21,10 @@ By clicking on the following symbols, it is possible to do the following actions
       <img alt="Add Directory Symbol" src=https://github.com/boazf/IWG/blob/master/images/AddDirSymb.png/>
     </td>
     <td>
-      To the right of the address line
+      Right of the address line
     </td>
     <td>
-      By clicking on this symbol it is possible to create a new directory in the current directory.
+      Create a new directory in the current directory.
     </td>
   </tr>
   <tr>
@@ -32,10 +32,10 @@ By clicking on the following symbols, it is possible to do the following actions
       <img src=https://github.com/boazf/IWG/blob/master/images/UploadFileSymb.png alt="Upload File Symbol"/>
     </td>
     <td>
-      To the right of the address line
+      Right of the address line
     </td>
     <td>
-      By clicking on this symbol it is possible to upload a file to the current directory
+      Upload a file to the current directory
     </td>
   </tr>
   <tr>
@@ -43,10 +43,10 @@ By clicking on the following symbols, it is possible to do the following actions
       <img src=https://github.com/boazf/IWG/blob/master/images/DeleteSymb.png alt="Delete Symbol"/>
     </td>
     <td>
-      On the left side of each file or directory line
+      Left side of a file or directory line
     </td>
     <td>
-      By clicking on this symbol it is possible to delete a file or a directory, depending of the specific item listed in the line.
+      Delete a file or a directory, depending of the specific item listed in the line.
     </td>
   </tr>
   <tr>
@@ -54,10 +54,10 @@ By clicking on the following symbols, it is possible to do the following actions
       <img src=https://github.com/boazf/IWG/blob/master/images/ChangeDirSymb.png alt="Change directory Symbol"/>
     </td>
     <td>
-      On the left side of each directory line
+      Left side of a directory line
     </td>
     <td>
-      By clicking on this symbol it is possible to change the current directory.
+      Change the current directory.
     </td>
   </tr>
   <tr>
@@ -65,10 +65,10 @@ By clicking on the following symbols, it is possible to do the following actions
       <img src=https://github.com/boazf/IWG/blob/master/images/DownloadFileSymb.png alt="Download File Symbol"/>
     </td>
     <td>
-      On the left side of each file line
+      Left side of a file line
     </td>
     <td>
-      By clicking on this symbol it is possible to download the file to the local file system.
+      Download the file to the local file system.
     </td>
   </tr>
 </table>
