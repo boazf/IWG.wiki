@@ -79,4 +79,6 @@ The logs directory contains log files from various dates. The log file name repr
 
 For example, in order to edit the config.txt file, it is possible to download it from the root directory, edit it and save it. Then upload it to the root directory.<br/>
 
-When uploading and downloading files, the file names are preserved. However, if you download a file and there is already a file with the same name in the download directory, the downloaded file will be renamed. This is done by the browser.
+When uploading and downloading files, the file names are preserved. However, if you download a file and there is already a file with the same name in the download directory, the downloaded file will be renamed. This is done by the browser.<br/>
+
+The wwwroot directory contains all the files required to render the web pages supported by the box.
