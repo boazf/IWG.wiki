@@ -1,5 +1,9 @@
-The files page is not accessible from the menu. In order to access this page, you should enter in the browser address line http://your-box-IP-address/files. The files page looks as follows:<br/>
-![Files Screenshot](https://github.com/boazf/IWG/blob/master/images/FilesScreenshot.png)<br/>
+The files page is not accessible from the menu. In order to access this page, you should enter in the browser address line http://your-box-IP-address/files. This page can be used in order to view and/or modify the content of the micro SD card.<br/>
+
+The files web page looks as follows:<br/>
+<kbd>
+<img alt="Files Screenshot" src="https://github.com/boazf/IWG/blob/master/images/FilesScreenshot.png" /><br/>
+</kbd><br/>
 The address line looks as follows:<br/>
 ![Files Address Line](https://github.com/boazf/IWG/blob/master/images/FilesAddressLine.png)<br/>
 The address line contains the path to the current directory that the page lists its content. The '~' sign stand for the root directory.<br/>
