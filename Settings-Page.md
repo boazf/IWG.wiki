@@ -1,6 +1,8 @@
 The web application implement a settings page. Using this page the user can control the various parameters of the application. When clicking the Settings option in the web application's menu you are switched to the following web page:
 
-![Basic Setting](https://github.com/boazf/IWG/blob/master/images/BasicSettingsScreenshot.png)
+<kbd>
+<img alt="Basic Setting" src="https://github.com/boazf/IWG/blob/master/images/BasicSettingsScreenshot.png"/>
+</kbd><br/>
 
 Using this page the user can disable auto-recovery. This is useful when you intentionally disconnect internet, like when you make changes to your internet infrastructure and you don't want that the device will start recovery cycles while you are making the changes. While auto-recovery is disabled, the user will see a note in the control page that auto-recovery is disabled. The user can still initiate router or modem recoveries by pressing the corresponding switch, or check connectivity and start recovery cycles if there is no connectivity.
 
@@ -12,13 +14,17 @@ Any change in the parameters should be followed by clicking on the save button, 
 
 When clicking on the Advanced tab, the following screen appears:
 
-![Advanced Settings](https://github.com/boazf/IWG/blob/master/images/AdvancedSettingsScreenshot.png)
+<kbd>
+<img alt="Advanced Settings" src="https://github.com/boazf/IWG/blob/master/images/AdvancedSettingsScreenshot.png"/>
+</kbd><br/>
 
 This screen is used for more advanced application settings. The first two parameters sets the router and modem disconnect time. This is the time period that the modem or router is disconnected from power. The third and fourth parameters sets the maximum time to wait for internet connectivity to resume after the power was turned off and on to the corresponding device (router or modem). Connection test period sets the time between connectivity checks. This is the time period between sending ping messages for validating connectivity. When limit recovery cycles is turned off, recovery cycles will continue infinitely until internet connectivity is resumed. When limit recovery cycles is set to on, the number of recovery cycles is set to a maximum number. If this number of recovery cycles exceeds, recovery is declared as failed recovery. The application will continuously check internet connectivity and if connectivity is resumed it will switch to connected state. While recovery is in failed state, the user can still initiate router or modem recovery cycles and also trigger connectivity checks from the control page. The last parameter is Daylight Saving time (DST). This should be set to on during DST and off otherwise. If this parameter is not set correctly then shown history records will be off by an hour.
 
 When clicking on the History tab, the following screen appears:
 
-![History Setup](https://github.com/boazf/IWG/blob/master/images/HistorySettingsScreenshot.png)
+<kbd>
+<img alt="History Setup" src="https://github.com/boazf/IWG/blob/master/images/HistorySettingsScreenshot.png"/>
+</kbd><br/>
 
 This screen is used to setup the maximum number of history records to store.
 
