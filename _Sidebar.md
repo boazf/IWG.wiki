@@ -7,7 +7,7 @@ Web pages:<br/>
 
 * **[History Page](https://github.com/boazf/IWG/wiki/History-Page)**
 
-* **[History Page](https://github.com/boazf/IWG/wiki/Files-Page)**
+* **[Files Page](https://github.com/boazf/IWG/wiki/Files-Page)**
 
 **[Controlling the box manually](https://github.com/boazf/IWG/wiki/Manual-Control)**
 
