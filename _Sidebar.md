@@ -11,6 +11,8 @@ Web pages:<br/>
 
 **[Controlling the box manually](https://github.com/boazf/IWG/wiki/Manual-Control)**
 
+**[Using the Box with a Single Device](https://github.com/boazf/IWG/wiki/Using-the-Box-with-a-Single-Device)**
+
 **[Recovery State Machine](https://github.com/boazf/IWG/wiki/Recovery-State-Machine)**
 
 **[Electrical Diagram and PCB](https://github.com/boazf/IWG/wiki/Electrical-Diagram-and-PCB)**
