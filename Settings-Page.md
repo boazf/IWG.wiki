@@ -28,7 +28,7 @@ When clicking on the History tab, the following screen appears:
 <img alt="History Setup" src="https://github.com/boazf/IWG/blob/master/images/HistorySettingsScreenshot.png"/>
 </kbd><br/>
 
-This screen is used to setup the maximum number of history records to store. If the number of records is reduced, the records from the latest time are deleted. Enlarging the number back to what is was before, or larger, will not make the deleted records to reappear.
+This screen is used to setup the maximum number of history records to store. If the number of records is reduced, latest records are deleted. Enlarging the number back to what is was before, or larger, will not make the deleted records to reappear.
 
 All configuration parameters are stored in EEPROM memory so it will persist over shutdowns. Also history records are stored in EEPROM memory.
 
