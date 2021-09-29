@@ -3,6 +3,8 @@ File CONFIG.TXT resides in the root directory of the micro SD card. Various valu
 
 The value is everything that follows the '=' (equal sign), including spaces and any other characters until the new line character '\n'. '\r' characters are ignored.
 
+The default value of a variable is used in case the variable is omitted from the file.
+
 The content of the file is as follows:
 
 <table>
