@@ -9,6 +9,8 @@ Web pages:<br/>
 
 * **[Files Page](https://github.com/boazf/IWG/wiki/Files-Page)**
 
+* **[CONFIG.TXT](https://github.com/boazf/IWG/wiki/CONFIG.TXT)**
+
 **[Controlling the Box Manually](https://github.com/boazf/IWG/wiki/Manual-Control)**
 
 **[Using the Box with a Single Device](https://github.com/boazf/IWG/wiki/Using-the-Box-with-a-Single-Device)**
