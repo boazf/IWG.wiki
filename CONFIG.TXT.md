@@ -8,13 +8,14 @@ The default value of a variable is used in case the variable is omitted from the
 The content of the file is as follows:
 
 <table>
-    <thead>
+    <theadz>
         <td><h4>Value Name</h4></td>
         <td><h4>Units</h4></td>
         <td><h4>Default Value</h4></td>
         <td><h4>Functionality</h4></td>
         <td><h4>Comment</h4></td>
     </thead>
+    <tbody>
     <tr>
         <td>TimeServer</td>
         <td>String</td>
@@ -134,4 +135,5 @@ The content of the file is as follows:
         <td>The password to use for connecting to the WiFi.</td>
         <td>Only valid when WiFi is used.</td>
     </tr>
+    </tbody>
 </table>
