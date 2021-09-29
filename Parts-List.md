@@ -19,7 +19,7 @@ Following is the list of all components required for building the box. The list 
 [Blue/Red/Yello Pushbutton with 3V LED 12x12x7.3mm](https://www.aliexpress.com/item/1005001600601415.html?spm=a2g0s.9042311.0.0.27424c4djenpeO)<br/>
 [Self-Locking 220VAC Power Switch with White Light Indicator 12mm](https://www.aliexpress.com/item/4001246312476.html?spm=a2g0s.9042311.0.0.27424c4djenpeO)<br/>
 [HB9500 4 Pins Power Terminal](https://www.aliexpress.com/item/4000902287561.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)<br/>
-[32GB MicroSD Card](https://www.aliexpress.com/item/32690158317.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9) (a much smaller card can suffice too)<br/>
+[16GB MicroSD Card](https://www.aliexpress.com/item/32690158317.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9) (a much smaller card can suffice too)<br/>
 [Fuse Holder 5x20mm](https://www.aliexpress.com/item/32996661831.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)<br/>
 [2 Pins Connector](https://www.aliexpress.com/item/4000612724031.html?spm=a2g0s.9042311.0.0.27424c4d1Vgvhg)<br/>
 [Triac BTA16](https://www.aliexpress.com/item/32895587434.html?spm=a2g0s.9042311.0.0.27424c4d1OUuiS)<br/>
