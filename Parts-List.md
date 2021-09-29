@@ -1,4 +1,4 @@
-Following is the list of all components required for building the box. The list does not include various screws and nuts.
+Following is the list of all components required for building the box. The list does not include various screws and nuts the are also required.
 
 [39Ω/150Ω/330Ω/10KΩ Resistos](https://www.aliexpress.com/item/1005002369557854.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [3.3VDC/3W Power Supply](https://www.aliexpress.com/item/32921302345.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
