@@ -1,4 +1,5 @@
-**The links in this list can be viewed only from a browser not running on a smartphone. For some reason links to AliExpress product pages do not work from a smartphone.**<br/>
+Following is the list of all components required for building the box. This does not include various screws and nuts.
+
 [39Ω/150Ω/330Ω/10KΩ Resistos](https://www.aliexpress.com/item/1005002369557854.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [3.3VDC/3W Power Supply](https://www.aliexpress.com/item/32921302345.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [Panel Mount 3.3V LED Indicator](https://www.aliexpress.com/item/1005002629483980.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
