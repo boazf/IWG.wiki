@@ -7,11 +7,11 @@ The content of the file is as follows:
 
 <table>
     <thead>
-        <td>Value Name</td>
-        <td>Units</td>
-        <td>Default Value</td>
-        <td>Functionality</td>
-        <td>Comment</td>
+        <td><h4>Value Name</h4></td>
+        <td><h4>Units</h4></td>
+        <td><h4>Default Value</h4></td>
+        <td><h4>Functionality</h4></td>
+        <td><h4>Comment</h4></td>
     </thead>
     <tr>
         <td>TimeServer</td>
@@ -24,7 +24,7 @@ The content of the file is as follows:
         <td>TimeZone</td>
         <td>Minutes</td>
         <td>0</td>
-        <td>The difference of the local time zone from GMT in minutes. A negative number for is used for time zones that are west to GMT and positive number for time zones that are east to GMT.</td>
+        <td>The difference of the local time zone from GMT in minutes. A negative number is used for time zones that are west to GMT and a positive number for time zones that are east to GMT.</td>
         <td></td>
     </tr>
     <tr>
@@ -32,20 +32,20 @@ The content of the file is as follows:
         <td>Minutes</td>
         <td>0</td>
         <td>The number of minutes to add to the local time during daylight saving time.</td>
-        <td>Daylight saving time is set to on or off in the Advanced Settings page.</td>
+        <td>Daylight saving time is set to ON or OFF in the Advanced Settings page.</td>
     </tr>
     <tr>
         <td>DNSAvailTimeSec</td>
         <td>Seconds</td>
         <td>300</td>
-        <td>During initialization the code is waiting for DNS queries to succeed. The queried values are the configured values in the Basic Settings page. If DNS queries did not succeed during this time the code will finish initialization and will start recovery cycles.</td>
+        <td>During initialization the code is waiting for DNS queries to succeed. The queried addresses are the addresses set in the Basic Settings page. If DNS queries did not succeed during this time the code will finish initialization and will start recovery cycles.</td>
         <td></td>
     </tr>
     <tr>
         <td>MACAddress</td>
         <td>MAC Address</td>
         <td>00-AA-BB-CC-DE-02</td>
-        <td>The wired Ethernet adapter can be set with a MAC address. This MAC address can be used then to assign a static IP address to the box in the router.</td>
+        <td>The wired Ethernet adapter can be set with a MAC address. This MAC address can then be used to assign a static IP address to the box by the router.</td>
         <td>Valid only in wired Ethernet adapter.</td>
     </tr>
     <tr>
@@ -74,14 +74,14 @@ The content of the file is as follows:
         <td>IP Address</td>
         <td>0.0.0.0</td>
         <td>The IP address of the Internet gateway. This is usually the IP address of the router.</td>
-        <td>Must have a valid address in case IP address is set other than 0.0.0.0, otherwise the IP address is ignored and the router will assign an IP address  to the box.</td>
+        <td>Must have a valid address in case IP address is set other than 0.0.0.0, otherwise the IP address is ignored and the router will assign an IP address to the box.</td>
     </tr>
     <tr>
         <td>Subnet</td>
-        <td>IP Address</td>
+        <td>Subnet mask</td>
         <td>0.0.0.0</td>
-        <td>This is the subnet value. Usually it is set to 255.255.255.0</td>
-        <td>Must have a valid value in case IP address is set other than 0.0.0.0, otherwise the IP address is ignored and the router will assign an IP address  to the box.</td>
+        <td>This is the subnet mask value. Usually it is set to 255.255.255.0</td>
+        <td>Must have a valid value in case IP address is set other than 0.0.0.0, otherwise the IP address is ignored and the router will assign an IP address to the box.</td>
     </tr>
     <tr>
         <td>ModemRelay</td>
@@ -101,21 +101,21 @@ The content of the file is as follows:
         <td>SingleDevice</td>
         <td>Boolean</td>
         <td>false</td>
-        <td>The box can be configured to switch and recover only on device. This can be done by setting the value to true.</td>
+        <td>The box can be configured to recover only one device. This is done by setting the value to true.</td>
         <td>For more information about this configuration see "Using the Box with a Single Device" wiki page</td>
     </tr>
     <tr>
         <td>DeviceName</td>
         <td>String</td>
         <td>Router</td>
-        <td>It is possible to rename the Router with a different name such as Access Point or anything else. This was mainly done for the single device configuration, but can be done regardless.</td>
+        <td>It is possible to rename the Router with a different name such as Access Point or anything else. This was mainly done for the case of single device configuration, but it can be used regardless.</td>
         <td></td>
     </tr>
     <tr>
         <td>SkipRouterTime</td>
         <td>Seconds</td>
         <td>3600</td>
-        <td>The recovery logic is set so router recovery is first attempted and if connectivity is not resumed then modem recovery is attempted after some time. However, this logic is modified to attempt modem recovery first if connectivity is lost sooner than this configuration value after a successful router recovery. This is done in order to overcome the situation where router recovery resumes Internet connectivity for a short time and then connectivity is lost again and only modem recovery can resume connectivity for a longer time.</td>
+        <td>The recovery logic is set so usually router recovery is first attempted and if connectivity is not resumed then modem recovery is attempted. This logic is modified to attempt modem recovery first if connectivity is lost sooner than this configuration value after a successful router recovery. This is done in order to overcome the situation where router recovery resumes Internet connectivity for a short time and then connectivity is lost again and only modem recovery can resume connectivity for a longer time.</td>
         <td></td>
     </tr>
     <tr>
