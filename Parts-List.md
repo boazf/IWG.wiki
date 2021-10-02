@@ -11,7 +11,7 @@ Following is the list of all components required for building the box. The list 
 [10/6 Pins 1.27mm Pitch JTAG Male Socket](https://www.aliexpress.com/item/1005001311332780.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [0.1uF/50V Capacitors](https://www.aliexpress.com/item/32865098104.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [Microswitch 4.5x4.5x3.8mm Pushbutton](https://www.aliexpress.com/item/32909221119.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
-[ESP-WROOM-32U Microprocessor](https://www.aliexpress.com/item/4001053879702.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
+[ESP-WROOM-32U Microprocessor](https://www.aliexpress.com/item/4001053879702.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l) or [ESP32-S](https://www.aliexpress.com/item/1005002434261689.html?spm=a2g0s.9042311.0.0.764f4c4dSPUgLv) or [ESP-WROOM-32D](https://www.aliexpress.com/item/1005001940684888.html?spm=a2g0o.productlist.0.0.343227118eTc1N&algo_pvid=6a5f5c24-cc21-4737-8c17-40d278aabfde&algo_exp_id=6a5f5c24-cc21-4737-8c17-40d278aabfde-0&pdp_ext_f=%7B%22sku_id%22%3A%2212000018170441035%22%7D). Choose according to the needs of your specific project.<br/>
 [Panel mount RJ45 Female Socket](https://www.aliexpress.com/item/32956665771.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd) (optional)<br/>
 [Plastic Project Box 115x90x55mm](https://www.aliexpress.com/item/4000774620905.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd)<br/>
 [1A 5x20mm Fuse](https://www.aliexpress.com/item/33002831916.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)<br/>
