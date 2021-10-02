@@ -10,4 +10,6 @@ DeviceName=Access Point
 
 This will rename the device to "Access Point". Do not add quotes to the configuration line. The default value for DeviceName is Router. So if it is omitted from CONFIG.TXT file its actual value is Router.
 
-When using a single device, it is not necessary to mount all the components that control the second device. If you want to use a three pins connector for the main power (CN1), then you should mount all the components for switching the modem: R5-R8, C3, U6, Q2. Then change the RouterRelay configuration parameter in CONFIG.TXT to 25. This way the router logic in the software will actually control the modem part of the electrical circuit. The components that control the router are R1-R4, C2, U5, Q1. They can be omitted in the PCB.
+When using a single device, it is not necessary to mount all the components that control the second device. It is possible to use a three pins connector for the main power (CN1), then you should mount all the components for switching the router: R5-R8, C3, U6, Q2.The components that control the router are R1-R4, C2, U5, Q1. They can be omitted in the PCB.
+
+Also in a single device configuration, it is possible to omit SW4 and R4 from the switchboard. However, R8, the pullup resistor should be mounted.
