@@ -15,7 +15,7 @@ Following is the list of all components required for building the box. The list 
 [Panel mount RJ45 Female Socket](https://www.aliexpress.com/item/32956665771.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd) (optional)<br/>
 [Plastic Project Box 115x90x55mm](https://www.aliexpress.com/item/4000774620905.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd)<br/>
 [1A 5x20mm Fuse](https://www.aliexpress.com/item/33002831916.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)<br/>
-[Dual 220VAC Socket](https://www.aliexpress.com/item/4000802019349.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)<br/>
+[Dual 220VAC Socket](https://www.aliexpress.com/item/4000802019349.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap). When configured as a single device use [Single 220VAC Socket](https://www.aliexpress.com/item/32946723351.html?spm=a2g0s.9042311.0.0.27424c4dXh79Gf)<br/>
 [Blue/Red/Yello Pushbutton with 3V LED 12x12x7.3mm](https://www.aliexpress.com/item/1005001600601415.html?spm=a2g0s.9042311.0.0.27424c4djenpeO)<br/>
 [Self-Locking 220VAC Power Switch with White Light Indicator 12mm](https://www.aliexpress.com/item/4001246312476.html?spm=a2g0s.9042311.0.0.27424c4djenpeO)<br/>
 [HB9500 4 Pins Power Terminal](https://www.aliexpress.com/item/4000902287561.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)<br/>
