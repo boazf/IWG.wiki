@@ -1,5 +1,7 @@
 [Main board electrical diagram and PCB design](https://oshwlab.com/boazf/arduino-internet-recovery-box-v5)<br/>
 [Switchboard electrical diagram and PCB design](https://oshwlab.com/boazf/switch-board-v3)<br/>
+
+**Note:** The images are of a previous version. The current version is very similar to the previous version. The difference is that the router and modem connection points in CN1 are swapped. Also the modem and router indicators connectors are swapped.
 ***
 Non-assembled PCBs:<br/>
 ![Non-assembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg)<br/>
