@@ -1,5 +1,5 @@
-[Main board electrical diagram and PCB design](https://oshwlab.com/boazf/arduino-internet-recovery-box-v4)<br/>
-[Switchboard electrical diagram and PCB design](https://oshwlab.com/boazf/switch-board-v2)<br/>
+[Main board electrical diagram and PCB design](https://oshwlab.com/boazf/arduino-internet-recovery-box-v5)<br/>
+[Switchboard electrical diagram and PCB design](https://oshwlab.com/boazf/switch-board-v3)<br/>
 ***
 Non-assembled PCBs:<br/>
 ![Non-assembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg)<br/>
