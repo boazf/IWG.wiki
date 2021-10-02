@@ -89,16 +89,16 @@ The content of the file is as follows:
     </tr>
     <tr>
         <td>ModemRelay</td>
-        <td>GPIO Number</td>
-        <td>0</td>
-        <td>The GPIO number for switching the modem power. This must be 25.</td>
+        <td>GPIO Pin Number</td>
+        <td>26</td>
+        <td>The GPIO pin number for switching the modem power. This must be 26.</td>
         <td>Ignored in case of single device configuration (see below).</td>
     </tr>
     <tr>
         <td>RouterRelay</td>
-        <td>GPIO Number</td>
-        <td>0</td>
-        <td>The GPIO number for switching the router power. This must be 26 in non single device configuration. Or it can be either 25 or 26 in case of a single device configuration (see below).</td>
+        <td>GPIO Pin Number</td>
+        <td>25</td>
+        <td>The GPIO pin number for switching the router power. This must be 25.</td>
         <td></td>
     </tr>
     <tr>
