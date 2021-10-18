@@ -1,4 +1,4 @@
-File CONFIG.TXT resides in the root directory of the micro SD card. Various values of the software can be set by editing the content of this file. After changing the content of CONFIG.TXT the new values take in effect only after rebooting the box. The content of the file is in the following format:
+File CONFIG.TXT resides in the root directory of the micro SD card. Various values of the software can be set by editing the content of this file. After changing the content of CONFIG.TXT the new values take in effect only after rebooting the device. The content of the file is in the following format:
 
 [Value Name]=[Value]
 
@@ -58,8 +58,8 @@ The content of the file is as follows:
         </td>
         <td>
             <ul>
-                <li><b>Wired</b>: the wired Ethernet adapter can be assigned with a MAC address. This MAC address can then be used to assign a static IP address to the box by the router.</li>
-                <li><b>WiFi</b>: used to make the box connect to a specific access point in order to check its connectivity. If the default value is used, the box will connect to an arbitrary access point. If there is only one access point (router) then this is not important. But if there are several access points, then it is important that each box will connect to a specific access point in order to specifically monitor and recover it.</li> 
+                <li><b>Wired</b>: the wired Ethernet adapter can be assigned with a MAC address. This MAC address can then be used to assign a static IP address to the device by the router.</li>
+                <li><b>WiFi</b>: used to make the device connect to a specific access point in order to check its connectivity. If the default value is used, the device will connect to an arbitrary access point. If there is only one access point (router) then this is not important. But if there are several access points, then it is important that each device will connect to a specific access point in order to specifically monitor and recover it.</li> 
             </ul>
         </td>
         <td>Different functionality in case of wired ethernet and WiFi.</td>
@@ -68,21 +68,21 @@ The content of the file is as follows:
         <td>RouterInitTimeSec</td>
         <td>Seconds</td>
         <td>10</td>
-        <td>It was observed that some routers when started together with the box may assign a bad IP address to the box if the wired Ethernet is initialized very soon after the router was started. So this value sets the time to wait from starting the box until the wired Ethernet adapter is initialized.</td>
+        <td>It was observed that some routers when started together with the device may assign a bad IP address to the device if the wired Ethernet is initialized very soon after the router was started. So this value sets the time to wait from starting the device until the wired Ethernet adapter is initialized.</td>
         <td>Valid only in wired Ethernet adapter.</td>
     </tr>
     <tr>
         <td>TimeUpdatePriodMin</td>
         <td>Minutes</td>
         <td>20</td>
-        <td>The box repeatedly queries the time server to compensate for time skews. This value sets the time between queries.</td>
+        <td>The device repeatedly queries the time server to compensate for time skews. This value sets the time between queries.</td>
         <td>Valid only in wired Ethernet adapter. When WiFi is used the time library is doing it according to logic implemented in it.</td>
     </tr>
     <tr>
         <td>IP</td>
         <td>IP Address</td>
         <td>0.0.0.0</td>
-        <td>The IP address to assign to the box. If set to 0.0.0.0 the router will assign the address. The address assigned by the router may vary from time to time and so it will be difficult to realize which address the box is assign with in order to access its HTML interface. So in case using the router for assigning the IP address it is advisable to configure the router to assign a static address.</td>
+        <td>The IP address to assign to the device . If set to 0.0.0.0 the router will assign the address. The address assigned by the router may vary from time to time and so it will be difficult to realize which address the device is assign with in order to access its HTML interface. So in case using the router for assigning the IP address it is advisable to configure the router to assign a static address.</td>
         <td>In case this value is other than 0.0.0.0, gateway and subnet parameters must also be set with valid values.</td>
     </tr>
     <tr>
@@ -90,14 +90,14 @@ The content of the file is as follows:
         <td>IP Address</td>
         <td>0.0.0.0</td>
         <td>The IP address of the Internet gateway. This is usually the IP address of the router.</td>
-        <td>Must have a valid address in case IP address is set other than 0.0.0.0, otherwise the IP address is ignored and the router will assign an IP address to the box.</td>
+        <td>Must have a valid address in case IP address is set other than 0.0.0.0, otherwise the IP address is ignored and the router will assign an IP address to the device.</td>
     </tr>
     <tr>
         <td>Subnet</td>
         <td>Subnet mask</td>
         <td>0.0.0.0</td>
         <td>This is the subnet mask value. Usually it is set to 255.255.255.0</td>
-        <td>Must have a valid value in case IP address is set other than 0.0.0.0, otherwise the IP address is ignored and the router will assign an IP address to the box.</td>
+        <td>Must have a valid value in case IP address is set other than 0.0.0.0, otherwise the IP address is ignored and the router will assign an IP address to the device.</td>
     </tr>
     <tr>
         <td>ModemRelay</td>
@@ -117,8 +117,8 @@ The content of the file is as follows:
         <td>SingleDevice</td>
         <td>Boolean</td>
         <td>false</td>
-        <td>The box can be configured to recover only one device. This is done by setting the value to true.</td>
-        <td>For more information about this configuration see "Using the Box with a Single Device" wiki page</td>
+        <td>The device can be configured to recover only one device. This is done by setting the value to true.</td>
+        <td>For more information about this configuration see "Using the Device with a Single Device" wiki page</td>
     </tr>
     <tr>
         <td>DeviceName</td>
