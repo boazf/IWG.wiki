@@ -118,7 +118,7 @@ The content of the file is as follows:
         <td>Boolean</td>
         <td>false</td>
         <td>The device can be configured to recover only one device. This is done by setting the value to true.</td>
-        <td>For more information about this configuration see "Using the Device with a Single Device" wiki page</td>
+        <td>For more information about this configuration see "Controlling a Single Device" wiki page</td>
     </tr>
     <tr>
         <td>DeviceName</td>
