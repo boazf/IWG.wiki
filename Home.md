@@ -1,4 +1,4 @@
-# Arduino Internet Recovery Device
+# Arduino Internet Watchdog Device
 
 This project is intended to run on ESP32 with SD card reader and optionally a wired ethernet adapter. The code is developed using PlatformIO in visual studio code.
 
