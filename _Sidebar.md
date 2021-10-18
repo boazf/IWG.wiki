@@ -11,9 +11,9 @@ Web pages:<br/>
 
 **[CONFIG.TXT](https://github.com/boazf/IWG/wiki/CONFIG.TXT)**
 
-**[Controlling the Box Manually](https://github.com/boazf/IWG/wiki/Manual-Control)**
+**[Controlling the Device Manually](https://github.com/boazf/IWG/wiki/Manual-Control)**
 
-**[Using the Box with a Single Device](https://github.com/boazf/IWG/wiki/Using-the-Box-with-a-Single-Device)**
+**[Using the Device with a Single Device](https://github.com/boazf/IWG/wiki/Using-the-Box-with-a-Single-Device)**
 
 **[Recovery State Machine](https://github.com/boazf/IWG/wiki/Recovery-State-Machine)**
 
