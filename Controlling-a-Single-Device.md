@@ -1,4 +1,4 @@
-Some modems include also a router, so it is not possible to separately restart the router and the modem. They must be restarted together and there is no other (second) device. The box can be configured to control only one device. This can be done by adding the following line to CONFIG.TXT file:
+Some modems include also a router, so it is not possible to separately restart the router and the modem. They must be restarted together and there is no other (second) device. The device can be configured to control only a single device. This can be done by adding the following line to CONFIG.TXT file:
 
 SingleDevice=true
 
