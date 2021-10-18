@@ -1,4 +1,4 @@
-# Arduino Internet Recovery Box
+# Arduino Internet Recovery Device
 
 This project is intended to run on ESP32 with SD card reader and optionally a wired ethernet adapter. The code is developed using PlatformIO in visual studio code.
 
@@ -14,10 +14,10 @@ Edit the content of file config.txt on the SD card. The content is pretty much s
 
 The project is designed so that it is possible to connect to the LAN using the ESP32's WiFi, or using a wired Ethernet adapter. In case WiFi is used, then the configuration file should also contain the SSID and password to connect to the LAN.
 
-There are also four pushbuttons with an LED in each of them. the pushbuttons are used to initiate connectivity checks and recovery cycles manually. The LEDs are used to report the status of the box, such as normal status when imternet is available, or whether a recovery cycle is on-going.
+There are also four pushbuttons with an LED in each of them. the pushbuttons are used to initiate connectivity checks and recovery cycles manually. The LEDs are used to report the status of the device, such as normal status when imternet is available, or whether a recovery cycle is on-going.
 
 The application is running a state machine that starts in a state where it tests the connectivity by sending ping messages to configurable addresses. If it finds that the connectivity is OK it waits a configurable time an then test connectivity again and so on. If connectivity is lost, it starts a recovery cycle. First it turns off the power to the router waits a configurable time and turns on the router power. Then it waits a configurable time for the connectivity to resume. While it waits for the connectivity to resume it continuously sends ping messages to the configured addresses. If connectivity is resumed within the configured time, it returns to the first state. If connectivity was not resumed, it turns off the modem power waits a configurable time and turns on the modem power. Then it waits a configurable time for the connectivity to resume. If connectivity was resumed, it goes to the first state. Else it starts a new router recovery. This can go on forever, until connectivity is resumed, or a configurable maximum number of recovery cycles.
 
-The recovery control module that is internally implemented by a state machine (described above) that exports observer objects that triggers events upon changes in recovery states. One observer is updating the HTML user interface. A second observer is triggering another state machine that generate history information about previous recoveries. A third observer is updating the LEDs on the box panel.
+The recovery control module that is internally implemented by a state machine (described above) that exports observer objects that triggers events upon changes in recovery states. One observer is updating the HTML user interface. A second observer is triggering another state machine that generate history information about previous recoveries. A third observer is updating the LEDs on the device panel.
 
 In order to load code to the ESP32 processor, you need to have some sort of serial COM port connected to the TX/RX lines in the Program connector (6 pins). Then you need to press the reset and boot microswitches in order for the code to get loaded. Same as with [ESP-32S](https://www.aliexpress.com/item/32818934987.html?spm=a2g0s.9042311.0.0.27424c4dumZ6FE) board. I use the ESP-Prog board, it also sets the IO0 and EN lines. So you don't need to fiddle with the boot and reset microswitches every time you want to load new code. Also the ESP-Prop board lets you do inline debugging. For that you'll need to use the 10 pins Debug connector.
