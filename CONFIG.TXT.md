@@ -4,7 +4,7 @@ File CONFIG.TXT resides in the root directory of the micro SD card. Various valu
 
 The value is everything that follows the '=' (equal sign), including spaces and any other characters until the new line character '\n'. '\r' characters are ignored.
 
-A line starting with ; at column 0 are considered as a comment line.
+A line starting with ; at column 0 is considered as a comment line.
 
 The default value of a variable is used in case the variable is omitted from the file.
 
