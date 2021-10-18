@@ -13,7 +13,7 @@ Web pages:<br/>
 
 **[Controlling the Device Manually](https://github.com/boazf/IWG/wiki/Manual-Control)**
 
-**[Controlling a Single Device](https://github.com/boazf/IWG/wiki/Using-the-Box-with-a-Single-Device)**
+**[Controlling a Single Device](https://github.com/boazf/IWG/wiki/Controlling-a-Single-Device)**
 
 **[Recovery State Machine](https://github.com/boazf/IWG/wiki/Recovery-State-Machine)**
 
