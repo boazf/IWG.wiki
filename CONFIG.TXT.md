@@ -4,6 +4,8 @@ File CONFIG.TXT resides in the root directory of the micro SD card. Various valu
 
 The value is everything that follows the '=' (equal sign), including spaces and any other characters until the new line character '\n'. '\r' characters are ignored.
 
+A line starting with ; at column 0 are considered as a comment line.
+
 The default value of a variable is used in case the variable is omitted from the file.
 
 The content of the file is as follows:
@@ -48,9 +50,19 @@ The content of the file is as follows:
     <tr>
         <td>MACAddress</td>
         <td>MAC Address</td>
-        <td>00-AA-BB-CC-DE-02</td>
-        <td>The wired Ethernet adapter can be set with a MAC address. This MAC address can then be used to assign a static IP address to the box by the router.</td>
-        <td>Valid only in wired Ethernet adapter.</td>
+        <td>
+            <ul>
+                <li><b>Wired</b>: 00-AA-BB-CC-DE-02</li>
+                <li><b>WiFi</b>: 00-00-00-00-00-00</li>
+            </ul>
+        </td>
+        <td>
+            <ul>
+                <li><b>Wired</b>: the wired Ethernet adapter can be assigned with a MAC address. This MAC address can then be used to assign a static IP address to the box by the router.</li>
+                <li><b>WiFi</b>: used to make the box connect to a specific access point in order to check its connectivity. If the default value is used, the box will connect to an arbitrary access point. If there is only one access point (router) then this is not important. but if there are several access points, then it is important that each box will connect to a specific access point in order to specifically monitor and recover it.</li> 
+            </ul>
+        </td>
+        <td>Different functionality in case of wired ethernet and WiFi.</td>
     </tr>
     <tr>
         <td>RouterInitTimeSec</td>
@@ -71,7 +83,7 @@ The content of the file is as follows:
         <td>IP Address</td>
         <td>0.0.0.0</td>
         <td>The IP address to assign to the box. If set to 0.0.0.0 the router will assign the address. The address assigned by the router may vary from time to time and so it will be difficult to realize which address the box is assign with in order to access its HTML interface. So in case using the router for assigning the IP address it is advisable to configure the router to assign a static address.</td>
-        <td></td>
+        <td>In case this value is other than 0.0.0.0, gateway and subnet parameters must also be set with valid values.</td>
     </tr>
     <tr>
         <td>Gateway</td>
