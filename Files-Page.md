@@ -1,4 +1,4 @@
-The files page is not accessible from the menu. In order to access this page, you should enter in the browser address line http://your-box-IP-address/files. This page can be used in order to view and/or modify the content of the micro SD card.<br/>
+The files page is not accessible from the menu. In order to access this page, you should enter in the browser address line http://your-device-IP-address/files. This page can be used in order to view and/or modify the content of the micro SD card.<br/>
 
 The files web page looks as follows:<br/>
 <kbd>
@@ -85,4 +85,4 @@ For example, in order to edit the config.txt file, it is possible to download it
 
 When uploading and downloading files, the file names are preserved. However, if you download a file and there is already a file with the same name in the download directory, the downloaded file will be renamed. This is done by the browser.<br/>
 
-The wwwroot directory contains all the files required to render the web pages supported by the box.
+The wwwroot directory contains all the files required to render the web pages supported by the device.
