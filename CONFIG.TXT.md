@@ -59,7 +59,7 @@ The content of the file is as follows:
         <td>
             <ul>
                 <li><b>Wired</b>: the wired Ethernet adapter can be assigned with a MAC address. This MAC address can then be used to assign a static IP address to the device by the router.</li>
-                <li><b>WiFi</b>: used to make the device connect to a specific access point in order to check its connectivity. If the default value is used, the device will connect to an arbitrary access point. If there is only one access point (router) then this is not important. But if there are several access points, then it is important that each device will connect to a specific access point in order to specifically monitor and recover it.</li> 
+                <li><b>WiFi</b>: used to make the device connect to a specific access point by its MAC address. If the default value is used, the device will connect to an arbitrary access point. If there is only one access point (router) then this is not important. But if there are several access points, then it is important that each device will connect to a specific access point in order to specifically monitor and recover it.</li> 
             </ul>
         </td>
         <td>Different functionality in case of wired ethernet and WiFi.</td>
