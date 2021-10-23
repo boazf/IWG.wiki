@@ -1,6 +1,6 @@
 # Arduino Internet Watchdog Device
 
-This project is intended to run on ESP32 with SD card reader and optionally a wired ethernet adapter. The code is developed using PlatformIO in visual studio code.
+This project is intended to run on ESP32 with SD card reader and optionally a wired ethernet adapter. The code is developed using PlatformIO in visual studio code. The project is designed so that it is possible to connect to the LAN either using the ESP32's WiFi, or using a wired Ethernet adapter (USR-ES1, or other W5500 based adapter). 
 
 What it does is basically periodically ping a server on the internet and optionally a local address on the LAN. If ping fails, it switches the router power to off and then on after several seconds. Then it waits for internet connectivity to resume. If internet connectivity is not resumed after some time, it switches the modem power to off and then on after several seconds. Then it waits for internet connectivity to resume. If internet connectivity is not resume, it goes again through the recovery attempt cycles until internet connectivity resumes, or maximum recovery cycles exceeded.
 
@@ -8,11 +8,9 @@ There are quite a few configurable parameters to this software, like name of ser
 
 There is also an implementation of a web (HTML) site that is used as a human interface for monitoring, controlling and configuring the software. The web site also has a page for reporting recoveries history.
 
-The files in the SD directory should be (tree) copied to an SD card and be placed in the SD card reader.
+The code should be compiled using either the wifi or the wired environments, depending on the chosen configuration. That is whether the LAN connection is done using the ESP32's WiFi, or a wired ethernet adapter. Then the code should be uploaded to the ESP32. The files in the SD directory should be (tree) copied to an SD card and be placed in the SD card reader.
 
-Edit the content of file config.txt on the SD card. The content is pretty much self-explanatory. The TimeServer parameter is used for setting the server name used for getting the current GMT time using NTP protocol. The TimeZone parameter is used to set the local time. The value is in minutes and can also be negative. DST is number of minutes to add to the time during daylight saving time. Then there are parameters for setting Ethernet. The code uses static IP address so the site address is always the same. Then you can also set the pin numbers for switching the router and modem power using relays. For more elaborated information see [CONFIG.TXT](https://github.com/boazf/IWG/wiki/CONFIG.TXT) wiki page.
-
-The project is designed so that it is possible to connect to the LAN using the ESP32's WiFi, or using a wired Ethernet adapter. In case WiFi is used, then the configuration file should also contain the SSID and password to connect to the LAN.
+Edit the content of file config.txt on the SD card. The content is pretty much self-explanatory. The TimeServer parameter is used for setting the server name used for getting the current GMT time using NTP protocol. The TimeZone parameter is used to set the local time. The value is in minutes and can also be negative. DST is number of minutes to add to the time during daylight saving time. Then there are parameters for setting Ethernet. The code uses static IP address so the site address is always the same. Then you can also set the pin numbers for switching the router and modem power using relays. In case WiFi is used, then the configuration file should also contain the SSID and password to connect to the LAN. For more elaborated information see [CONFIG.TXT](https://github.com/boazf/IWG/wiki/CONFIG.TXT) wiki page.
 
 There are also four pushbuttons with an LED in each of them. the pushbuttons are used to initiate connectivity checks and recovery cycles manually. The LEDs are used to report the status of the device, such as normal status when internet is available, or whether a recovery cycle is on-going.
 
