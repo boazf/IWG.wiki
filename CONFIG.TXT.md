@@ -103,22 +103,22 @@ The content of the file is as follows:
         <td>ModemRelay</td>
         <td>GPIO Pin Number</td>
         <td>26</td>
-        <td>The GPIO pin number for switching the modem power. This must be 26.</td>
-        <td>Ignored in case of single device configuration (see below).</td>
+        <td>The GPIO pin number for switching the modem power.</td>
+        <td>This must be 26 if the proposed PCB is used. Ignored in case of single device configuration (see below).</td>
     </tr>
     <tr>
         <td>RouterRelay</td>
         <td>GPIO Pin Number</td>
         <td>25</td>
-        <td>The GPIO pin number for switching the router power. This must be 25.</td>
-        <td></td>
+        <td>The GPIO pin number for switching the router power.</td>
+        <td>This must be 25 if the proposed PCB is used.</td>
     </tr>
     <tr>
         <td>SingleDevice</td>
         <td>Boolean</td>
         <td>false</td>
         <td>The device can be configured to recover only one device. This is done by setting the value to true.</td>
-        <td>For more information about this configuration see "Controlling a Single Device" wiki page</td>
+        <td>For more information about this configuration see <a href=https://github.com/boazf/IWG/wiki/Controlling-a-Single-Device>Controlling a Single Device</a> wiki page</td>
     </tr>
     <tr>
         <td>DeviceName</td>
@@ -131,7 +131,7 @@ The content of the file is as follows:
         <td>SkipRouterTime</td>
         <td>Seconds</td>
         <td>3600</td>
-        <td>The recovery logic is set so usually router recovery is first attempted and if connectivity is not resumed then modem recovery is attempted. This logic is modified to attempt modem recovery first if connectivity is lost sooner than this configuration value after a successful router recovery. This is done in order to overcome the situation where router recovery resumes Internet connectivity for a short time and then connectivity is lost again and only modem recovery can resume connectivity for a longer time.</td>
+        <td>The recovery logic is set so usually router recovery is first attempted and if connectivity is not resumed then modem recovery is attempted. This logic is modified to attempt modem recovery first if connectivity is lost sooner than this configuration value after a successful router recovery. This is done in order to overcome the situation where router recovery resumes Internet connectivity for a short time and then connectivity is lost again and only modem recovery can resume connectivity for longer time.</td>
         <td></td>
     </tr>
     <tr>
