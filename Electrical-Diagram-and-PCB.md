@@ -9,11 +9,12 @@ It is possible to build the project without the manual control switchboard and c
 ***
 Non-assembled PCBs:<br/>
 ![Non-assembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg)<br/>
+![Non-assembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8843.png)<br/>
 
 ***
 Assembled main PCB:<br/>
-![Assembled PCB1](https://github.com/boazf/IWG/blob/master/images/PCB1.jpg)<br/>
-![Assembled PCB2](https://github.com/boazf/IWG/blob/master/images/PCB2.jpg)<br/>
+![Assembled PCB1](https://github.com/boazf/IWG/blob/master/images/IMG_8840.png)<br/>
+![Assembled PCB2](https://github.com/boazf/IWG/blob/master/images/IMG_8842.png)<br/>
 
 ***
 Assembled switchboard:<br/>
