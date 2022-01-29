@@ -1,6 +1,6 @@
 Front panel:<br/>
 The two green lamps indicate whether power is connected to the router and the modem accordingly. The other four lamps at the bottom are the lamps and buttons of the manual control.<br/>
-![Front Panel](https://github.com/boazf/IWG/blob/master/images/IMG_8557.JPG)
+![Front Panel](https://github.com/boazf/IWG/blob/master/images/IMG_8837.png)
 
 ***
 
@@ -14,11 +14,11 @@ Back side with 220VAC sockets. The 220VAC sockets are attached to the back side 
 
 ***
 The box opened:<br/>
-![Opened box](https://github.com/boazf/IWG/blob/master/images/IMG_8461.JPG)
+![Opened box](https://github.com/boazf/IWG/blob/master/images/IMG_8847.png)
 
 ***
 The printed circuit board:<br/>
-![Opened box](https://github.com/boazf/IWG/blob/master/images/IMG_8462.JPG)
+![Opened box](https://github.com/boazf/IWG/blob/master/images/IMG_8845.png)
 
 ***
 The switch board and indicator lamps:<br/>
