@@ -9,6 +9,8 @@ Web pages:<br/>
 
 * **[Files Page](https://github.com/boazf/IWG/wiki/Files-Page)**
 
+**[Hardware Watchdog](https://github.com/boazf/IWG/wiki/Hardware-Watchdog)**
+
 **[CONFIG.TXT](https://github.com/boazf/IWG/wiki/CONFIG.TXT)**
 
 **[Controlling the Device Manually](https://github.com/boazf/IWG/wiki/Manual-Control)**
