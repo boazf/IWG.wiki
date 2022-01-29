@@ -148,5 +148,19 @@ The content of the file is as follows:
         <td>The password to use for connecting to the WiFi.</td>
         <td>Only valid when WiFi is used.</td>
     </tr>
+    <tr>
+        <td>HardResetPeriodDays</td>
+        <td>Days</td>
+        <td>3</td>
+        <td>Number of days between hard resets.</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>HardResetTime</td>
+        <td>Time (hh:mm)</td>
+        <td>4:30</td>
+        <td>The time when to initiate hard reset.</td>
+        <td>The time is always in 24 hours format.</td>
+    </tr>
     </tbody>
 </table>
