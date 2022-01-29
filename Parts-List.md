@@ -1,6 +1,6 @@
 Following is the list of all components required for building the device. The list does not include various screws and nuts that are also required.
 
-[39Ω/150Ω/330Ω/10KΩ Resistos](https://www.aliexpress.com/item/1005002369557854.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
+[39Ω/150Ω/330Ω/3.3KΩ/10KΩ/20KΩ/68KΩ/470KΩ 1/4W Resistos](https://www.aliexpress.com/item/1005002369557854.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [3.3VDC/3W Power Supply](https://www.aliexpress.com/item/32921302345.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [Panel Mount 3.3V LED Indicator](https://www.aliexpress.com/item/1005002629483980.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [5nF/400V Capacitors](https://www.aliexpress.com/item/1005002863669805.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
@@ -10,8 +10,17 @@ Following is the list of all components required for building the device. The li
 [10/6 Pins 1.27mm pitch JTAG Cable](https://www.aliexpress.com/item/32967146013.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [10/6 Pins 1.27mm Pitch JTAG Male Socket](https://www.aliexpress.com/item/1005001311332780.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [0.1uF/50V Capacitors](https://www.aliexpress.com/item/32865098104.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
+[10uF/50V Monolithic Ceramic Capacitor](https://www.aliexpress.com/item/32848919879.html?spm=a2g0o.9042311.0.0.27424c4dyIx9MO)<br/>
+[22uF/16V Aluminum Electrolytic Capacitor](https://www.aliexpress.com/item/1005002447539225.html?spm=a2g0o.9042311.0.0.27424c4dwNn3Ad)<br/>
+[10nF/50V Monolithic Ceramic Capacitor](https://www.aliexpress.com/item/1005002382642013.html?spm=a2g0o.9042311.0.0.27424c4doEh6ap)<br/>
+[1uF/50V Aluminum Electrolytic Capacitor](https://www.aliexpress.com/item/1005003239315576.html?spm=a2g0o.9042311.0.0.27424c4doEh6ap)<br/>
+[IN4148 Switching Diode](https://www.aliexpress.com/item/32664096485.html?spm=a2g0o.productlist.0.0.24491555NdZzSM&algo_pvid=16cd298f-9e99-485f-a590-f6691fa3b2c0&algo_exp_id=16cd298f-9e99-485f-a590-f6691fa3b2c0-6&pdp_ext_f=%7B%22sku_id%22%3A%2259944749166%22%7D&pdp_pi=-1%3B0.85%3B-1%3B-1%40salePrice%3BILS%3Bsearch-mainSearch)<br/>
 [Microswitch 4.5x4.5x3.8mm Pushbutton](https://www.aliexpress.com/item/32909221119.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [ESP-WROOM-32U Microprocessor](https://www.aliexpress.com/item/4001053879702.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l) or [ESP32-S](https://www.aliexpress.com/item/1005002434261689.html?spm=a2g0s.9042311.0.0.764f4c4dSPUgLv). Choose according to the needs of your specific project.<br/>
+[Omron G5V-1-3VDC 6Pin SPDT Mini Signal Relay For PCB](https://www.aliexpress.com/item/1005001820598685.html?spm=a2g0o.9042311.0.0.27424c4dpNUi3y)<br/>
+[2N2222A TO-92 Transistor](https://www.aliexpress.com/item/33017401736.html?spm=a2g0o.9042311.0.0.27424c4dw2yIy0)<br/>
+[DIP Switch](https://www.aliexpress.com/item/4001080352446.html?spm=a2g0o.9042311.0.0.27424c4dIogkQU)<br/>
+[TLC556CN Dual Timer IC](https://www.aliexpress.com/item/4001080352446.html?spm=a2g0o.9042311.0.0.27424c4dIogkQU)<br/>
 [Panel mount RJ45 Female Socket](https://www.aliexpress.com/item/32956665771.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd) (optional)<br/>
 [Plastic Project Box 115x90x55mm](https://www.aliexpress.com/item/4000774620905.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd)<br/>
 [1A 5x20mm Fuse](https://www.aliexpress.com/item/33002831916.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)<br/>
