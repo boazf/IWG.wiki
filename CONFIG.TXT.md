@@ -158,7 +158,7 @@ The content of the file is as follows:
     <tr>
         <td>HardResetTime</td>
         <td>Time (hh:mm)</td>
-        <td>4:30</td>
+        <td>3:00</td>
         <td>The time when to initiate hard reset.</td>
         <td>The time is always in 24 hours format.</td>
     </tr>
