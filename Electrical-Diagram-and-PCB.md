@@ -5,7 +5,6 @@ Instead of a PCB it is possible to use a development board (e.g., [ESP32-DevkitC
 
 It is possible to build the project without the manual control switchboard and control the device only using the HTML interface. If you choose not to have the manual control switchboard, you should still wire the four pullup resistors R5-R8 of the switchboard. Otherwise without making the necessary modifications to the software, the software will go berserk.
 
-**Note:** The images are of a previous version. The current version is very similar to the previous version. The difference is that the router and modem connection points in CN1 are swapped. Also the modem and router indicators connectors are swapped.
 ***
 Non-assembled PCBs:<br/>
 ![Non-assembled PCBs](https://github.com/boazf/IWG/blob/master/images/IMG_8469.jpg)<br/>
