@@ -1,7 +1,7 @@
 Following is the list of all components required for building the device. The list does not include various screws and nuts that are also required.
 
 [39Ω/150Ω/330Ω/3.3KΩ/10KΩ/20KΩ/68KΩ/470KΩ 1/4W Resistos](https://www.aliexpress.com/item/1005002369557854.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
-[3.3VDC/3W Power Supply](https://www.aliexpress.com/item/32921302345.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
+[3.3VDC/3W Power Supply](https://www.aliexpress.com/item/1005001361658640.html?spm=a2g0o.9042311.0.0.27424c4d6Bu20Y)<br/>
 [Panel Mount 3.3V LED Indicator](https://www.aliexpress.com/item/1005002629483980.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [5nF/400V Capacitors](https://www.aliexpress.com/item/1005002863669805.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [USR-ES1 Ethernet Adaptor](https://www.aliexpress.com/item/32598945210.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU) (optional)<br/>
