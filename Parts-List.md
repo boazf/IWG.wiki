@@ -30,9 +30,8 @@ Following is the list of all components required for building the device. The li
 [HB9500 4 Pins Power Terminal](https://www.aliexpress.com/item/4000902287561.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9). A 3 pins power terminal can be used in single device configuration.<br/>
 [16GB MicroSD Card](https://www.aliexpress.com/item/32690158317.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9) (a much smaller card can suffice too)<br/>
 [Fuse Holder 5x20mm](https://www.aliexpress.com/item/32996661831.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)<br/>
-[2 Pins Connector](https://www.aliexpress.com/item/4000612724031.html?spm=a2g0s.9042311.0.0.27424c4d1Vgvhg)<br/>
 [Triac BTA16](https://www.aliexpress.com/item/32895587434.html?spm=a2g0s.9042311.0.0.27424c4d1OUuiS)<br/>
 [Cable Gland PG-7](https://www.aliexpress.com/item/4000257613078.html?spm=a2g0s.9042311.0.0.27424c4dQ4ATOX)<br/>
-[3 Pins Connector](https://www.aliexpress.com/item/33018729203.html?spm=a2g0s.9042311.0.0.27424c4dKacK3v)<br/>
+[2/3 Pins Connector](https://www.aliexpress.com/item/33018729203.html?spm=a2g0s.9042311.0.0.27424c4dKacK3v)<br/>
 [Power Cable 2 Cores 18AWG](https://www.aliexpress.com/item/33033335605.html?spm=a2g0s.9042311.0.0.27424c4dUDu9qK)<br/>
 [ESP-Prog  - JTAG Debugger and code loader](https://www.amazon.com/gp/product/B085X1JVZ1/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1) - Required only for uploading code and debugging the code. Alternatively, for just uploading code, it is possible to use some simple USB to serial port adapter such as [CP2102](https://www.aliexpress.com/item/32717057832.html?spm=a2g0s.9042311.0.0.27424c4drfgolQ)<br/>
