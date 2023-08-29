@@ -10,7 +10,7 @@ Following is the list of all components required for building the device. The li
 [10/6 Pins 1.27mm pitch JTAG Cable](https://www.aliexpress.com/item/32967146013.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [10/6 Pins 1.27mm Pitch JTAG Male Socket](https://www.aliexpress.com/item/1005001311332780.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [0.1uF/50V Capacitors](https://www.aliexpress.com/item/32865098104.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
-[10nF/50V Monolithic Ceramic Capacitor](https://www.aliexpress.com/item/32848919879.html?spm=a2g0o.9042311.0.0.27424c4dyIx9MO)<br/>
+[10uF/50V Monolithic Ceramic Capacitor](https://www.aliexpress.com/item/32848919879.html?spm=a2g0o.9042311.0.0.27424c4dyIx9MO)<br/>
 [22uF/16V Aluminum Electrolytic Capacitor](https://www.aliexpress.com/item/1005002447539225.html?spm=a2g0o.9042311.0.0.27424c4dwNn3Ad)<br/>
 [10nF/50V Monolithic Ceramic Capacitor](https://www.aliexpress.com/item/1005002382642013.html?spm=a2g0o.9042311.0.0.27424c4doEh6ap)<br/>
 [1uF/50V Aluminum Electrolytic Capacitor](https://www.aliexpress.com/item/1005003239315576.html?spm=a2g0o.9042311.0.0.27424c4doEh6ap)<br/>
