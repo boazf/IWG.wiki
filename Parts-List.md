@@ -5,7 +5,7 @@ Following is the list of all components required for building the device. The li
 [Panel Mount 3.3V LED Indicator](https://www.aliexpress.com/item/1005002629483980.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [5nF/400V Capacitors](https://www.aliexpress.com/item/1005002863669805.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [USR-ES1 Ethernet Adaptor](https://www.aliexpress.com/item/32598945210.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU) (optional)<br/>
-[MOC3063 Opto-Coupler](https://www.aliexpress.com/item/4001206161856.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
+[MOC3063 Opto-Coupler](https://vi.aliexpress.com/item/1005002865154918.html?spm=a2g0o.productlist.main.1.16a256253TIo55&algo_pvid=6bfea025-9d9b-48e3-8826-8a7508da5056&algo_exp_id=6bfea025-9d9b-48e3-8826-8a7508da5056-0&pdp_npi=4%40dis%21ILS%214.74%214.74%21%21%211.22%21%21%40211b88f016933274159985140e1e0a%2112000022519492152%21sea%21IL%21196568767%21&curPageLogUid=jLnaLfWcP0VN)<br/>
 [Micro SD Mini Adapter](https://www.aliexpress.com/item/32867572635.html?spm=a2g0s.9042311.0.0.27424c4dFRg7Gw) - You'll need to replace the header with a 90° header<br/>
 [10/6 Pins 1.27mm pitch JTAG Cable](https://www.aliexpress.com/item/32967146013.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [10/6 Pins 1.27mm Pitch JTAG Male Socket](https://www.aliexpress.com/item/1005001311332780.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
