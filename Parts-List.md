@@ -30,7 +30,7 @@ Following is the list of all components required for building the device. The li
 [HB9500 4 Pins Power Terminal](https://www.aliexpress.com/item/4000902287561.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9). A 3 pins power terminal can be used in single device configuration.<br/>
 [16GB MicroSD Card](https://www.aliexpress.com/item/32690158317.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9) (a much smaller card can suffice too)<br/>
 [Fuse Holder 5x20mm](https://www.aliexpress.com/item/32996661831.html?spm=a2g0s.9042311.0.0.27424c4dvgYma9)<br/>
-[Triac BTA16](https://www.aliexpress.com/item/32895587434.html?spm=a2g0s.9042311.0.0.27424c4d1OUuiS)<br/>
+[Triac BTA16](https://vi.aliexpress.com/item/1005001837513951.html?spm=a2g0o.productlist.main.1.6ca074c3oCqPNT&algo_pvid=c033da41-f95a-4088-af00-1e8c937ca642&algo_exp_id=c033da41-f95a-4088-af00-1e8c937ca642-0&pdp_npi=4%40dis%21ILS%216.61%215.95%21%21%211.70%21%21%40211b88f016933279802744866e1e0a%2112000017803327419%21sea%21IL%21196568767%21&curPageLogUid=opdWwtUIKx0X)<br/>
 [Cable Gland PG-7](https://www.aliexpress.com/item/4000257613078.html?spm=a2g0s.9042311.0.0.27424c4dQ4ATOX)<br/>
 [2/3 Pins Connector](https://www.aliexpress.com/item/33018729203.html?spm=a2g0s.9042311.0.0.27424c4dKacK3v)<br/>
 [Power Cable 2 Cores 18AWG](https://www.aliexpress.com/item/33033335605.html?spm=a2g0s.9042311.0.0.27424c4dUDu9qK)<br/>
