@@ -20,7 +20,7 @@ Following is the list of all components required for building the device. The li
 [Omron G5V-1-3VDC 6Pin SPDT Mini Signal Relay For PCB](https://www.aliexpress.com/item/1005001820598685.html?spm=a2g0o.9042311.0.0.27424c4dpNUi3y)<br/>
 [2N2222A TO-92 Transistor](https://vi.aliexpress.com/item/1005003763244147.html?spm=a2g0o.productlist.main.1.5aa69d20fmIbqB&algo_pvid=58deb14b-7f08-4aa9-a8ea-a8f73a37ba4e&algo_exp_id=58deb14b-7f08-4aa9-a8ea-a8f73a37ba4e-0&pdp_npi=4%40dis%21ILS%212.76%212.21%21%21%210.71%21%21%40211b88f016933267022455459e1e0a%2112000027082421826%21sea%21IL%21196568767%21&curPageLogUid=4RF1JQ2NZlaK)<br/>
 [DIP Switch](https://www.aliexpress.com/item/4001080352446.html?spm=a2g0o.9042311.0.0.27424c4dIogkQU)<br/>
-[TLC556CN Dual Timer IC](https://www.aliexpress.com/item/4001080352446.html?spm=a2g0o.9042311.0.0.27424c4dIogkQU)<br/>
+[TLC556CN Dual Timer IC](https://vi.aliexpress.com/item/1005004784200560.html?spm=a2g0o.productlist.main.3.d6bc44d3iWNRTR&algo_pvid=799c5aff-3b2e-4bad-a834-fafd71c8cf46&algo_exp_id=799c5aff-3b2e-4bad-a834-fafd71c8cf46-1&pdp_npi=4%40dis%21ILS%211.52%211.36%21%21%210.39%21%21%40211b88f016933267692366214e1e0a%2112000030474606897%21sea%21IL%21196568767%21&curPageLogUid=xAPYrSE6QbrW)<br/>
 [Panel mount RJ45 Female Socket](https://www.aliexpress.com/item/32956665771.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd) (optional)<br/>
 [Plastic Project Box 115x90x55mm](https://www.aliexpress.com/item/4000774620905.html?spm=a2g0s.9042311.0.0.27424c4dCV1Lnd)<br/>
 [1A 5x20mm Fuse](https://www.aliexpress.com/item/33002831916.html?spm=a2g0s.9042311.0.0.27424c4d7T6tap)<br/>
