@@ -6,7 +6,7 @@ Following is the list of all components required for building the device. The li
 [5nF/400V Capacitors](https://www.aliexpress.com/item/1005002863669805.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
 [USR-ES1 Ethernet Adaptor](https://www.aliexpress.com/item/32598945210.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU) (optional)<br/>
 [MOC3063 Opto-Coupler](https://www.aliexpress.com/item/4001206161856.html?spm=a2g0s.9042311.0.0.78a74c4dfKtZjU)<br/>
-[Micro SD Mini Adaptor](https://www.aliexpress.com/item/32867572635.html?spm=a2g0s.9042311.0.0.27424c4dFRg7Gw)<br/>
+[Micro SD Mini Adapter](https://www.aliexpress.com/item/32867572635.html?spm=a2g0s.9042311.0.0.27424c4dFRg7Gw) - You'll need to replace the header with a 90° header<br/>
 [10/6 Pins 1.27mm pitch JTAG Cable](https://www.aliexpress.com/item/32967146013.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [10/6 Pins 1.27mm Pitch JTAG Male Socket](https://www.aliexpress.com/item/1005001311332780.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
 [0.1uF/50V Capacitors](https://www.aliexpress.com/item/32865098104.html?spm=a2g0s.9042311.0.0.27424c4dLlkR1l)<br/>
