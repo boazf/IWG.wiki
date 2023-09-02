@@ -72,7 +72,7 @@ The content of the file is as follows:
         <td>Valid only in wired Ethernet adapter.</td>
     </tr>
     <tr>
-        <td>TimeUpdatePriodMin</td>
+        <td>TimeUpdatePeriodMin</td>
         <td>Minutes</td>
         <td>20</td>
         <td>The device repeatedly queries the time server to compensate for time skews. This value sets the time between queries.</td>
