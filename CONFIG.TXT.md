@@ -162,5 +162,11 @@ The content of the file is as follows:
         <td>The time when to initiate hard reset.</td>
         <td>The time is always in 24 hours format.</td>
     </tr>
+    <tr>
+        <td>OTAServer</td>
+        <td>String</td>
+        <td>OTADRIVE.COM</td>
+        <td>The name of the OTA server that is used for firmware upgrades.</td>
+    </tr>
     </tbody>
 </table>
