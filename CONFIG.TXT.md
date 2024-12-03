@@ -167,6 +167,7 @@ The content of the file is as follows:
         <td>String</td>
         <td>OTADRIVE.COM</td>
         <td>The name of the OTA server that is used for firmware upgrades.</td>
+        <td></td>
     </tr>
     </tbody>
 </table>
