@@ -47,5 +47,5 @@ When clicking the System tag, the following screen appears:
 <b>Current Version</b> is the version that is currently running on the device.<br/>
 <b>OTA Version</b> is the current version stored in the OTA server.<br/>
 <b>Refresh</b> button re-reads the OTA version and updates it in the screen<br/>
-<b>Upgrade</b> button upgrades the device version from the OTA server.<br/>
-<b>Reboot</b> button restarts the device.<br/>
+<b>Upgrade</b> button upgrades the device version from the OTA server. During upgrade, a progress bar appears to reflect upgrade progress. After upgrade is complete, the page is waiting for the device to start. When the device is started, it automatically navigates to the control page.<br/>
+<b>Reboot</b> button restarts the device. This is a cold restart. That is, power is disconnected and then reconnected to the device. This is done using the hardware watchdog. After rebooting, the page is waiting for the device to start. When the device is started it automatically navigates to the control page.<br/>
