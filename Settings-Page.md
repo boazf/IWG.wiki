@@ -1,5 +1,6 @@
 The web application implement a settings page. Using this page the user can control the various parameters of the application. When clicking the Settings option in the web application's menu you are switched to the following web page:
 
+<h2>Basic Settings</h2>
 <kbd>
 <img alt="Basic Setting" src="https://github.com/boazf/IWG/blob/master/images/BasicSettingsScreenshot.png"/>
 </kbd><br/>
@@ -14,6 +15,7 @@ Next is controlling periodic restart. It is possible to set time for when once i
 
 Any change in the parameters should be followed by clicking on the save button, else non of the changes will take in effect.
 
+<h2>Advanced Settings</h2>
 When clicking on the Advanced tab, the following screen appears:
 
 <kbd>
@@ -22,6 +24,7 @@ When clicking on the Advanced tab, the following screen appears:
 
 This screen is used for more advanced application settings. The first two parameters sets the router and modem disconnect time. This is the time period that the modem or router is disconnected from power. The third and fourth parameters sets the maximum time to wait for internet connectivity to resume after the power was turned off and on to the corresponding device (router or modem). Connection test period sets the time between connectivity checks. This is the time period between sending ping messages for validating connectivity. When limit recovery cycles is turned off, recovery cycles will continue infinitely until internet connectivity is resumed. When limit recovery cycles is set to on, the number of recovery cycles is set to a maximum number. If this number of recovery cycles exceeds, recovery is declared as failed recovery. The application will continuously check internet connectivity and if connectivity is resumed it will switch to connected state. While recovery is in failed state, the user can still initiate router or modem recovery cycles and also trigger connectivity checks from the control page. The last parameter is Daylight Saving time (DST). This should be set to on during DST and off otherwise. If this parameter is not set correctly then shown history records will be off by an hour.
 
+<h2>History Settings</h2>
 When clicking on the History tab, the following screen appears:
 
 <kbd>
@@ -34,6 +37,7 @@ All configuration parameters are stored in EEPROM memory so it will persist over
 
 It is possible to switch between settings tabs without saving changes. However after making all changes it is necessary to press the save button in order to make the changes take in effect. All changes in all tabs will be stored and take in effect. If the cancel button is presses all modifications will be lost and the control page will be shown. If selecting a menu item, all modifications will be lost and the corresponding page will be shown.
 
+<h2>System Settings</h2>
 When clicking the System tag, the following screen appears:
 
 <kbd>
