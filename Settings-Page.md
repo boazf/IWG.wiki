@@ -38,4 +38,10 @@ When clicking the System tag, the following screen appears:
 
 <kbd>
 <img alt="System Setup" src="https://github.com/boazf/IWG/blob/master/images/SystemSettingsScreenshot.png"/>
-</kdb><br/>
+</kbd><br/>
+
+<b>Current Version</b> is the version that is currently running on the device.<br/>
+<b>OTA Version</b> is the current version stored in the OTA server.<br/>
+<b>Refresh</b> button re-reads the OTA version and updates it in the screen<br/>
+<b>Upgrade</b> button upgrades the device version from the OTA server.<br/>
+<b>Reboot</b> button restarts the device.<br/>
