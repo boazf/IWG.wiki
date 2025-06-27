@@ -8,10 +8,12 @@ A line starting with ; at column 0 is considered as a comment line.
 
 The default value of a variable is used in case the variable is omitted from the file.
 
+It is possible to download CONFIG.TXT file using the [Files Page](https://github.com/boazf/IWG/wiki/Files-Page). Edit the file as necessary. Save the changes. Upload the modified file to the same location using the Files Page. Then reboot the device from the System tab of the [Settings Page](https://github.com/boazf/IWG/wiki/Settings-Page)
+
 The content of the file is as follows:
 
 <table>
-    <theadz>
+    <thead>
         <td><h4>Value Name</h4></td>
         <td><h4>Units</h4></td>
         <td><h4>Default Value</h4></td>
