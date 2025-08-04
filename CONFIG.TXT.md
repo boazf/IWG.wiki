@@ -155,7 +155,7 @@ The content of the file is as follows:
         <td>Days</td>
         <td>3</td>
         <td>Number of days between hard resets.</td>
-        <td></td>
+        <td>The valid values are 1 to 45. If the value is set outside this range, hard reset is disabled</td>
     </tr>
     <tr>
         <td>HardResetTime</td>
