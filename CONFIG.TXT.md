@@ -171,5 +171,19 @@ The content of the file is as follows:
         <td>The name of the OTA server that is used for firmware upgrades.</td>
         <td></td>
     </tr>
+    <tr>
+        <td>OTAWiFiApiKey</td>
+        <td>String</td>
+        <td></td>
+        <td>The OTA API key for updating WiFi firmware.</td>
+        <td>The default is empty string. Only valid with WiFi configuration.</td>
+    </tr>
+    <tr>
+        <td>OTAWiredApiKey</td>
+        <td>String</td>
+        <td></td>
+        <td>The OTA API key for updating wired firmware.</td>
+        <td>The default is empty string. Only valid with wired configuration.</td>
+    </tr>
     </tbody>
 </table>
