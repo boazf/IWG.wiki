@@ -39,4 +39,5 @@ The way that the screen is updated is using HTTP event-stream communications. Th
 
 The following video clip demonstrates a complete **recovery cycle**. The process starts when the **Check Connectivity** button is clicked. Connectivity is checked for several seconds, after which the system determines that no connection is available. The router recovery process then begins. Power to the router is disconnected, and the status line is updated accordingly. After a short delay, power is restored to the router. The system continues monitoring connectivity until the connection is re-established, at which point the status line is updated to indicate successful recovery. From the moment the **Check Connectivity** button is clicked until the recovery cycle is complete, the screen is dimmed and all controls are disabled. This prevents the user from performing any action that could interfere with the recovery process.
 
-[![Recovery Cycle demonstration](https://img.youtube.com/vi/fZsAcOl_SGI/hqdefault.jpg)](https://youtu.be/fZsAcOl_SGI)
+https://github.com/user-attachments/assets/43e1df0a-50f4-41ee-a729-9a508225a26b
+
