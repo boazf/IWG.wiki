@@ -36,8 +36,8 @@ A factory reset can be initiated manually while powering up the device. This pro
 To perform a factory reset:
 
 1. Press and hold the **blue button** while powering up the device. The **blue indicator** will light up.
-2. Release the blue button, then press the **red button** located next to it. The **red indicator** will light up.
-3. Release the red button, then press the **yellow button**. The **yellow indicator** will light up.
+2. Release the blue button, then press and hold the **red button** located next to it. The **red indicator** will light up after one second.
+3. Release the red button, then press and hold the **yellow button**. The **yellow indicator** will light up after one second.
 4. Release the yellow button.
 
 The entire sequence must be completed **within 10 seconds from power-up**. If the sequence is not completed within this time, the factory reset is cancelled and the device will continue its normal startup using the **current configuration**.
