@@ -51,21 +51,4 @@ When clicking the System tag, the following screen appears:
 <b>Reboot</b> button restarts the device. This is a cold restart. That is, power is disconnected and then reconnected to the device. This is done using the hardware watchdog. After rebooting, the page is waiting for the device to start. When the device is started it automatically navigates to the control page. During the reboot the power to the router and the modem remains on, though the power lamp indicators are turned off.<br/>
 <b>Factory Reset</b> button restores the IWG device to its original factory settings. When a factory reset is performed, all user-configurable settings stored on the device are erased and replaced with their default values. 
 
-**⚠️ Warning:** A factory reset permanently removes the current configuration. Make sure you have a record of any settings you may need to restore before performing the reset. Factory reset can also be useful if the stored configuration becomes corrupted or if incorrect settings prevent the device from operating normally. 
-
-### Factory Reset During Power-Up
-
-A factory reset can be initiated manually while powering up the device. This provides a way to restore the factory configuration even when the web interface is not accessible.
-
-To perform a factory reset:
-
-1. Press and hold the **blue button** while powering up the device. The **blue indicator** will light up.
-2. Release the blue button, then press the **red button** located next to it. The **red indicator** will light up.
-3. Release the red button, then press the **yellow button**. The **yellow indicator** will light up.
-4. Release the yellow button.
-
-The entire sequence must be completed **within 10 seconds from power-up**. If the sequence is not completed within this time, the factory reset is cancelled and the device will continue its normal startup using the **current configuration**.
-
-If the sequence is completed successfully within 10 seconds, the device will perform a **factory reset**, replacing the current configuration with the factory-default settings. The device will then start using the default configuration.
-
-> **⚠️ Warning:** A factory reset erases all user-configurable settings and recovery history data. This procedure should be used only when you intentionally want to restore the device to its factory-default configuration.
+**⚠️ Warning:** A factory reset permanently removes the current configuration and recovery history data. Make sure you have a record of any settings you may need to restore before performing the reset. Factory reset can also be useful if the stored configuration becomes corrupted or if incorrect settings prevent the device from operating normally. 
