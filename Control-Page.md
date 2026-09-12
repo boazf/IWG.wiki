@@ -3,8 +3,31 @@ The main page of the web application is the control page:
 <kbd>
 <img alt="Control Page" src="https://github.com/boazf/IWG/blob/master/images/ControlPageScreenShot.png" />
 </kbd><br/>
-Using this page you can manually initiate router or modem recovery cycles. You see the time since last recovery in the form: days.hours:minuts:seconds. The application is checking the connectivity once in every few minutes (configurable). So if you think that there is some problem with connectivity you can press the "Check Connectivity" button and the application will immediately check the connectivity and will start recovery cycles if necessary. When recovery is on going the screen shows the current state and is automatically updated when recovery phases are changing and when connectivity is resumed. Following is a screenshot when the router power is disconnected.
+Using this page, you can manually initiate a **router** or **modem recovery cycle**.
 
+The page displays the time elapsed since the last recovery in the following format:
+
+`days.hours:minutes:seconds`
+
+The application automatically checks Internet connectivity at regular intervals of a few minutes. The interval is configurable.
+
+If you suspect a connectivity problem and do not want to wait for the next automatic check, press the **Check Connectivity** button. The application will immediately check the connection and, if necessary, automatically start the appropriate recovery cycle.
+
+While a recovery cycle is in progress, the page displays the **current recovery state**. The display is automatically updated as the recovery progresses through its different phases and again when connectivity is restored.
+
+### System Information
+
+The bottom section of the **Control** page displays general information about the IWG device and its current configuration:
+
+- **Version** – The version number of the firmware currently running on the device.
+- **Build** – Identifies the firmware build and communication interface. For example, `Release/Wired` indicates a release build using a wired Ethernet connection.
+- **IP** – The IP address currently assigned to the IWG device on the local network.
+- **MAC** – The unique MAC address of the IWG network interface.
+- **Time** – The current date and time as maintained by the IWG device. This can be useful for verifying that the device clock has been synchronized correctly.
+
+This information is particularly useful for identifying the device, checking its network configuration, and troubleshooting communication or configuration problems.
+
+The following screenshot shows the page during a router recovery cycle, while power to the router is disconnected.
 <kbd>
 <img alt="Router Recovery" src="https://github.com/boazf/IWG/blob/master/images/RouterRecoveryScreenshot.png" />
 </kbd><br/>
