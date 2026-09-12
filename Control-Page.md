@@ -27,6 +27,7 @@ The bottom section of the **Control** page displays general information about th
 
 This information is particularly useful for identifying the device, checking its network configuration, and troubleshooting communication or configuration problems.
 
+### Recovery
 The following screenshot shows the page during a router recovery cycle, while power to the router is disconnected.
 <kbd>
 <img alt="Router Recovery" src="https://github.com/boazf/IWG/blob/master/images/RouterRecoveryScreenshot.png" />
