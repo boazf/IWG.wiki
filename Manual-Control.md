@@ -42,6 +42,6 @@ To perform a factory reset:
 
 The entire sequence must be completed **within 10 seconds from power-up**. If the sequence is not completed within this time, the factory reset is cancelled and the device will continue its normal startup using the **current configuration**.
 
-If the sequence is completed successfully within 10 seconds, the device will perform a **factory reset**, replacing the current configuration with the factory-default settings. The device will then restart using the default configuration.
+If the sequence is completed successfully within 10 seconds, the device will perform a **factory reset**, replacing the current configuration with the factory-default settings and delete all recovery history data.
 
 > **⚠️ Warning:** A factory reset erases all user-configurable settings and recovery history data. This procedure should be used only when you intentionally want to restore the device to its factory-default configuration.
