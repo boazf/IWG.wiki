@@ -31,7 +31,7 @@ Press the unlock (yellow) button for one second. This will cause the yellow and 
 
 ### Factory Reset During Power-Up
 
-A factory reset can also be initiated manually while powering up the device. This provides a way to restore the factory configuration even when the web interface is not accessible.
+A factory reset can be initiated manually while powering up the device. This provides a way to restore the factory configuration even when the web interface is not accessible.
 
 To perform a factory reset:
 
@@ -44,4 +44,4 @@ The entire sequence must be completed **within 10 seconds from power-up**. If th
 
 If the sequence is completed successfully within 10 seconds, the device will perform a **factory reset**, replacing the current configuration with the factory-default settings. The device will then restart using the default configuration.
 
-> **⚠️ Warning:** A factory reset erases all user-configurable settings. This procedure should be used only when you intentionally want to restore the device to its factory-default configuration.
+> **⚠️ Warning:** A factory reset erases all user-configurable settings and recovery history data. This procedure should be used only when you intentionally want to restore the device to its factory-default configuration.
