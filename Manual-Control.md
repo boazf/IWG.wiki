@@ -28,3 +28,20 @@ When a recovery cycle is in progress the corresponding red lamp blinks twice in 
 During this state the yellow unlock lamp and the two modem and router recovery lamp lit dimly and the blue lamp is turned off. During this state the device periodically tests internet connectivity. If internet connectivity is resumed, the blue lamp lit in full brightness and the other lamp continue to lit dimly. The user can initiate a recovery cycle by pressing the unlock button for one second and then pressing one of the recovery (modem or router) buttons within three seconds.
 ### Initiating Hard Reset:
 Press the unlock (yellow) button for one second. This will cause the yellow and the two red buttons to lit in full brightness for three seconds. Pressing the blue button during those three seconds will initiate hard reset cycle after about two seconds. During hard reset cycle the modem and router power remains connected. The power to the processor, micro SD adapter and the ethernet adapter is turned off for about 3 seconds and the reconnected. This causes initialization of the box without turning off the router and the modem. It is useful for instance when modifying the CONFIG.TXT file and causing the box to initialize according to the modified values in this file without disturbing Internet connectivity. 
+
+### Factory Reset During Power-Up
+
+A factory reset can also be initiated manually while powering up the device. This provides a way to restore the factory configuration even when the web interface is not accessible.
+
+To perform a factory reset:
+
+1. Press and hold the **blue button** while powering up the device. The **blue indicator** will light up.
+2. Release the blue button, then press the **red button** located next to it. The **red indicator** will light up.
+3. Release the red button, then press the **yellow button**. The **yellow indicator** will light up.
+4. Release the yellow button.
+
+The entire sequence must be completed **within 10 seconds from power-up**. If the sequence is not completed within this time, the factory reset is cancelled and the device will continue its normal startup using the **current configuration**.
+
+If the sequence is completed successfully within 10 seconds, the device will perform a **factory reset**, replacing the current configuration with the factory-default settings. The device will then restart using the default configuration.
+
+> **⚠️ Warning:** A factory reset erases all user-configurable settings. This procedure should be used only when you intentionally want to restore the device to its factory-default configuration.
