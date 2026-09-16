@@ -14,11 +14,11 @@ The content of the file is as follows:
 
 <table>
     <thead>
-        <td><h4>Value Name</h4></td>
-        <td><h4>Units</h4></td>
-        <td><h4>Default Value</h4></td>
-        <td><h4>Functionality</h4></td>
-        <td><h4>Comment</h4></td>
+        <td style="width: 12%"><h4>Value Name</h4></td>
+        <td style="width: 8%"><h4>Units</h4></td>
+        <td style="width: 12%"><h4>Default Value</h4></td>
+        <td style="width: 40%"><h4>Functionality</h4></td>
+        <td style="width: 30%"><h4>Comment</h4></td>
     </thead>
     <tbody>
     <tr>
