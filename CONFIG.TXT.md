@@ -187,8 +187,8 @@ The content of the file is as follows:
     </tr>
         <td>HostName</td>
         <td>String</td>
-        <td>InternetRecoveryBox</td>
-        <td>Assigns a network name to the device, so that it is possible to access the web interface using this network name and adding .local suffix. That is, if the default name is used, then the web interface can be accessed by specifying http:/InternetRecoveryBox.local</td>
-        <td>Works only in the WiFi version. Unavalable in wired version.</td>
+        <td></td>
+        <td>Assigns a network name to the device, so that it is possible to access the web interface using this network name and adding .local suffix. That is, if the assigned name is InternetRecoveryBox, then the web interface can be accessed by specifying http://InternetRecoveryBox.local</td>
+        <td>If this configuration variable remains unset, this feature is disabled. Keep in mind that when enabling this feature in the wired version, one out of the eight sockets is constantly kept open. This leaves only seven sockets available for the rest of the device. This may cause problems.</td>
     </tbody>
 </table>
