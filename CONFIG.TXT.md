@@ -185,5 +185,10 @@ The content of the file is as follows:
         <td>The OTA API key for updating wired firmware.</td>
         <td>The default is empty string. Only valid with wired configuration.</td>
     </tr>
+        <td>HostName</td>
+        <td>String</td>
+        <td>InternetRecoveryBox</td>
+        <td>Assigns a network name to the device, so that it is possible to access the web interface using this network name and adding .local suffix. That is, if the default name is used, then the web interface can be accessed by specifying http:/InternetRecoveryBox.local</td>
+        <td>Works only in the WiFi version. Unavalable in wired version.</td>
     </tbody>
 </table>
