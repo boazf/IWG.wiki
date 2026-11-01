@@ -185,10 +185,20 @@ The content of the file is as follows:
         <td>The OTA API key for updating wired firmware.</td>
         <td>The default is empty string. Only valid with wired configuration.</td>
     </tr>
+    <tr>
         <td>HostName</td>
         <td>String</td>
         <td></td>
         <td>Assigns a network name to the device, so that it is possible to access the web interface using this network name and adding .local suffix. That is, if the assigned name is InternetRecoveryBox, then the web interface can be accessed by specifying http://InternetRecoveryBox.local</td>
         <td>If this configuration variable remains unset, this feature is disabled. Keep in mind that when enabling this feature in the wired version, one out of the eight sockets is constantly kept open. This leaves only seven sockets available for the rest of the device. This may cause problems.</td>
+    </tr>
+    <tr>
+        <td>GWReconnectTimeSec</td>
+        <td>Long</td>
+        <td>60</td>
+        <td>After disconnecting and reconnecting the router, it is expected that communication with the router will resume within this number of seconds.
+        If communication is not resumed within the specified period, the box will perform hard reset and will restart. Hard reset does not disconnect
+        power from the router or the modem.</td>
+    </tr>
     </tbody>
 </table>
